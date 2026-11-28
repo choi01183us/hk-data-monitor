@@ -6,8 +6,8 @@
   "licence": "data.gov.hk 使用條款；香港機場管理局版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
   "requested_date": "2026-11-28",
-  "fetched_at": "2026-11-28T17:44:46.936Z",
-  "updated_at": "2026-11-28T17:40:38.000Z",
+  "fetched_at": "2026-11-28T23:55:30.163Z",
+  "updated_at": "2026-11-28T23:55:23.000Z",
   "records": [
     {
       "direction": "arrival",
@@ -6735,7 +6735,7 @@
           "airline": "HKE"
         }
       ],
-      "status": "預計 01:46 (29/11/2026)",
+      "status": "到閘口 01:53 (29/11/2026)",
       "statusCode": null
     },
     {
@@ -17991,5 +17991,5 @@
       "statusCode": null
     }
   ],
-  "content_hash": "79159ac111d6d9176d115dac9a79e0cf3f130899e43d172a76c2517c85a53014"
+  "content_hash": "53166bd700d3d7b0d4d563262957ca44e51eb6ce47898fed59ea81134ea2f216"
 }
