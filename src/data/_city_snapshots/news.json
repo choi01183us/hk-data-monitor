@@ -5,9 +5,29 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-11-28T08:21:00.888Z",
-  "updated_at": "2026-11-28T06:00:00.000Z",
+  "fetched_at": "2026-11-28T17:44:45.667Z",
+  "updated_at": "2026-11-28T12:08:41.000Z",
   "records": [
+    {
+      "title": "食環署嚴肅跟進人員涉嫌騙取暫離工作崗位批准的個案",
+      "url": "https://www.info.gov.hk/gia/general/202611/28/P2026112800633.htm",
+      "published_at": "2026-11-28T12:08:41.000Z"
+    },
+    {
+      "title": "政務司司長出席香港海外學人聯合會20週年慶典晚會致辭（只有中文）（附圖／短片）",
+      "url": "https://www.info.gov.hk/gia/general/202611/28/P2026112800594.htm",
+      "published_at": "2026-11-28T11:27:57.000Z"
+    },
+    {
+      "title": "勞工顧問委員會僱員代表選舉結果",
+      "url": "https://www.info.gov.hk/gia/general/202611/28/P2026112700264.htm",
+      "published_at": "2026-11-28T10:50:00.000Z"
+    },
+    {
+      "title": "行政長官主持首日二○二六年度勳銜頒授典禮（附短片）",
+      "url": "https://www.info.gov.hk/gia/general/202611/28/P2026112700313.htm",
+      "published_at": "2026-11-28T10:23:21.000Z"
+    },
     {
       "title": "切勿誤信虛假信息訛稱無需證明便可申請免試簽發香港駕照",
       "url": "https://www.info.gov.hk/gia/general/202611/28/P2026112700530.htm",
@@ -487,27 +507,7 @@
       "title": "​立法會：運輸及物流局局長就《2026年税務（修訂）（與航運有關的活動及實物大宗商品交易的税務寬減）條例草案》動議立法會採納報告發言（只有中文）",
       "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500574.htm",
       "published_at": "2026-11-25T13:17:29.000Z"
-    },
-    {
-      "title": "立法會：運輸及物流局局長就《2026年税務（修訂）（與航運有關的活動及實物大宗商品交易的税務寬減）條例草案》動議修正案發言（只有中文）",
-      "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500571.htm",
-      "published_at": "2026-11-25T13:16:22.000Z"
-    },
-    {
-      "title": "立法會：運輸及物流局局長就《2026年税務（修訂）（與航運有關的活動及實物大宗商品交易的税務寬減）條例草案》全體委員會審議階段修正案發言（只有中文）",
-      "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500572.htm",
-      "published_at": "2026-11-25T13:15:29.000Z"
-    },
-    {
-      "title": "立法會：運輸及物流局局長就《2026年稅務（修訂）（與航運有關的活動及實物大宗商品交易的稅務寬減）條例草案》恢復二讀辯論發言全文（只有中文）",
-      "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500608.htm",
-      "published_at": "2026-11-25T13:06:30.000Z"
-    },
-    {
-      "title": "立法會：醫務衞生局局長就「檢視醫療保險成效，提升醫療服務效率」議員議案開場發言（只有中文）",
-      "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500621.htm",
-      "published_at": "2026-11-25T12:26:00.000Z"
     }
   ],
-  "content_hash": "41507b4249940d736ce746efeac4a6d8c45db9680547c88eca7721728acf00d4"
+  "content_hash": "4d636da6a113f3e3efe03cddb1ac11b9ab7e6fa8aec316c02aebd052c2139d84"
 }
