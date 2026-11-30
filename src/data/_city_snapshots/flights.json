@@ -6,8 +6,8 @@
   "licence": "data.gov.hk 使用條款；香港機場管理局版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
   "requested_date": "2026-11-29",
-  "fetched_at": "2026-11-29T18:11:46.954Z",
-  "updated_at": "2026-11-29T18:11:12.000Z",
+  "fetched_at": "2026-11-30T00:41:15.938Z",
+  "updated_at": "2026-11-30T00:39:04.000Z",
   "records": [
     {
       "direction": "arrival",
@@ -6184,7 +6184,7 @@
       ],
       "flights": [
         {
-          "no": "CX 254",
+          "no": "CX 254D",
           "airline": "CPA"
         }
       ],
@@ -7938,7 +7938,7 @@
           "airline": "PAL"
         }
       ],
-      "status": "延遲",
+      "status": "到閘口 04:14 (30/11/2026)",
       "statusCode": null
     },
     {
@@ -8142,7 +8142,7 @@
           "airline": "SWR"
         }
       ],
-      "status": "預計 02:22 (30/11/2026)",
+      "status": "到閘口 02:31 (30/11/2026)",
       "statusCode": null
     },
     {
@@ -8230,7 +8230,7 @@
           "airline": "ETH"
         }
       ],
-      "status": "著陸於 01:36 (30/11/2026)",
+      "status": "到閘口 01:50 (30/11/2026)",
       "statusCode": null
     },
     {
@@ -18004,7 +18004,7 @@
           "airline": "PAL"
         }
       ],
-      "status": "預計 01:20 (30/11/2026)",
+      "status": "啟航 05:53 (30/11/2026)",
       "statusCode": null
     },
     {
@@ -18216,7 +18216,7 @@
           "airline": "ETH"
         }
       ],
-      "status": "預計 02:15 (30/11/2026)",
+      "status": "啟航 03:11 (30/11/2026)",
       "statusCode": null
     },
     {
@@ -18276,5 +18276,5 @@
       "statusCode": null
     }
   ],
-  "content_hash": "6697cafa3e2a18084c26400f148704cffb91142bc374022bc6fdcc12a06f8b28"
+  "content_hash": "042d0222061b294510e44579b2d2b8c52c38640067a0d47655b040022d4a58ac"
 }

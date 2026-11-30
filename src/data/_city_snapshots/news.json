@@ -5,9 +5,14 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-11-29T18:11:44.760Z",
-  "updated_at": "2026-11-29T14:35:43.000Z",
+  "fetched_at": "2026-11-30T00:41:12.859Z",
+  "updated_at": "2026-11-29T22:20:23.000Z",
   "records": [
+    {
+      "title": "行政長官祝賀神舟二十三號載人飛行任務取得圓滿成功",
+      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026112900502.htm",
+      "published_at": "2026-11-29T22:20:23.000Z"
+    },
     {
       "title": "​青衣南三級火警（三）",
       "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900637.htm",
@@ -502,12 +507,7 @@
       "title": "財經事務及庫務局局長在《信報》「2026 ESG可持續發展論壇──鞏固樞紐優勢　引領低碳新發展」致辭全文（只有中文）",
       "url": "https://www.info.gov.hk/gia/general/202611/26/P2026112600387.htm",
       "published_at": "2026-11-26T07:20:00.000Z"
-    },
-    {
-      "title": "《2026年商船（註冊）（修訂）條例草案》明日刊憲",
-      "url": "https://www.info.gov.hk/gia/general/202611/26/P2026112600286.htm",
-      "published_at": "2026-11-26T07:00:00.000Z"
     }
   ],
-  "content_hash": "a116e6eea051c78c67736aa36c157d5e5c5d225eee936a2a6e4725d4a630ae13"
+  "content_hash": "f7a0145eb97bb64ff89657119b6137270772d2fdd64119d2e8e436ca0bde013b"
 }
