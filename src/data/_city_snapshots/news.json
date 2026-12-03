@@ -5,9 +5,339 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-02T03:24:30.657Z",
-  "updated_at": "2026-12-02T03:00:00.000Z",
+  "fetched_at": "2026-12-03T02:59:48.550Z",
+  "updated_at": "2026-12-03T02:30:00.000Z",
   "records": [
+    {
+      "title": "行政長官在2026粵港澳院士峰會暨全國重點實驗室技術成果大灣區對接大會致辭（只有中文）（附短片）",
+      "url": "https://www.info.gov.hk/gia/general/202612/03/P2026120200193.htm",
+      "published_at": "2026-12-03T02:30:00.000Z"
+    },
+    {
+      "title": "​醫務衞生局局長赴海南省出席2026國際醫院認證與質量安全發展大會",
+      "url": "https://www.info.gov.hk/gia/general/202612/03/P2026120300211.htm",
+      "published_at": "2026-12-03T02:00:00.000Z"
+    },
+    {
+      "title": "國家財政部透過香港金融管理局的債務工具中央結算系統發行人民幣國債",
+      "url": "https://www.info.gov.hk/gia/general/202612/03/P2026120300206.htm",
+      "published_at": "2026-12-03T01:30:00.000Z"
+    },
+    {
+      "title": "香港海關「晴空」行動搗破跨國私煙集團（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200798.htm",
+      "published_at": "2026-12-02T13:45:00.000Z"
+    },
+    {
+      "title": "香港仔致命交通意外",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200805.htm",
+      "published_at": "2026-12-02T13:35:24.000Z"
+    },
+    {
+      "title": "食環署嚴肅跟進涉嫌違規事件　深化紀律誠信及內部管理改革",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200643.htm",
+      "published_at": "2026-12-02T12:38:12.000Z"
+    },
+    {
+      "title": "立法會：政務司司長動議通過《法律援助條例》及《刑事訴訟程序條例》擬議決議案發言（只有中文）（二）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200730.htm",
+      "published_at": "2026-12-02T11:40:00.000Z"
+    },
+    {
+      "title": "立法會：政務司司長動議通過《法律援助條例》及《刑事訴訟程序條例》擬議決議案發言（只有中文）（一）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200729.htm",
+      "published_at": "2026-12-02T11:39:40.000Z"
+    },
+    {
+      "title": "立法會：政務司司長根據《法律援助條例》及《刑事訴訟程序條例》動議擬議決議案總結發言（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200728.htm",
+      "published_at": "2026-12-02T11:38:02.000Z"
+    },
+    {
+      "title": "按揭證券公司舉行第四批基建貸款抵押證券發行的敲鑼儀式（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200608.htm",
+      "published_at": "2026-12-02T11:30:00.000Z"
+    },
+    {
+      "title": "立法會十五題：優化仲裁法律框架",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200611.htm",
+      "published_at": "2026-12-02T11:28:00.000Z"
+    },
+    {
+      "title": "​漁護署控告五名內地過港漁工涉嫌使用蛇籠捕魚（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200682.htm",
+      "published_at": "2026-12-02T11:20:00.000Z"
+    },
+    {
+      "title": "立法會：政務司司長根據《法律援助條例》及《刑事訴訟程序條例》動議擬議決議案致辭全文",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200709.htm",
+      "published_at": "2026-12-02T11:17:44.000Z"
+    },
+    {
+      "title": "香港海關偵破兩宗毒品案件並檢獲約四百九十萬元懷疑毒品（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200604.htm",
+      "published_at": "2026-12-02T10:46:43.000Z"
+    },
+    {
+      "title": "立法會主席、民政及文化體育和衞生事務委員會主席就前廳交流會的發言（只有中文）（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200637.htm",
+      "published_at": "2026-12-02T10:45:00.000Z"
+    },
+    {
+      "title": "香港海關偵破非註冊貴金屬及寶石交易商進行指明交易的案件",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200630.htm",
+      "published_at": "2026-12-02T10:18:00.000Z"
+    },
+    {
+      "title": "波蘭大波蘭省Ostrzeszów區禽肉及禽類產品暫停進口",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200428.htm",
+      "published_at": "2026-12-02T10:05:00.000Z"
+    },
+    {
+      "title": "立法會：勞工及福利局局長就「全面加強支援照顧者」動議辯論開場發言（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200624.htm",
+      "published_at": "2026-12-02T09:48:00.000Z"
+    },
+    {
+      "title": "政府欣悉醫委會就科大擬開辦醫學課程給予臨時認證",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200550.htm",
+      "published_at": "2026-12-02T09:35:00.000Z"
+    },
+    {
+      "title": "立法會：勞工及福利局局長就《2026年僱員再培訓（修訂）條例草案》全體委員會審議階段動議修正案發言全文（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200591.htm",
+      "published_at": "2026-12-02T09:28:00.000Z"
+    },
+    {
+      "title": "立法會：勞工及福利局局長《2026年僱員再培訓（修訂）條例草案》恢復二讀辯論發言全文（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200584.htm",
+      "published_at": "2026-12-02T09:26:00.000Z"
+    },
+    {
+      "title": "立法會六題：規管學童使用社交媒體及人工智能",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200521.htm",
+      "published_at": "2026-12-02T09:08:00.000Z"
+    },
+    {
+      "title": "律政司副司長在2026年讀懂中國國際會議（廣州）致辭（只有中文）（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200560.htm",
+      "published_at": "2026-12-02T09:05:00.000Z"
+    },
+    {
+      "title": "五年期港元特區政府機構債券透過重開進行投標的結果",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200572.htm",
+      "published_at": "2026-12-02T09:05:00.000Z"
+    },
+    {
+      "title": "終審法院首席法官結束澳洲坎培拉訪問",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200234.htm",
+      "published_at": "2026-12-02T09:00:00.000Z"
+    },
+    {
+      "title": "漁護署於烏溪沙村為狗隻畜養人提供社區外展服務（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200519.htm",
+      "published_at": "2026-12-02T08:55:00.000Z"
+    },
+    {
+      "title": "政務司副司長主持地區治理專組第十四次會議（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200408.htm",
+      "published_at": "2026-12-02T08:52:00.000Z"
+    },
+    {
+      "title": "壁屋懲教所青少年在囚人士考獲良好成績（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200258.htm",
+      "published_at": "2026-12-02T08:50:00.000Z"
+    },
+    {
+      "title": "財政司副司長出席2026年讀懂中國國際會議（廣州）——香港啓程「一五」服務「十五五」暨深度融入國家高質量發展論壇致辭（只有中文）（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200559.htm",
+      "published_at": "2026-12-02T08:45:13.000Z"
+    },
+    {
+      "title": "落實優惠稅制的修訂條例草案刊憲",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200455.htm",
+      "published_at": "2026-12-02T08:30:00.000Z"
+    },
+    {
+      "title": "​立法會三題：在學校推行急救必修課程",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200486.htm",
+      "published_at": "2026-12-02T08:26:00.000Z"
+    },
+    {
+      "title": "立法會二十一題：香港賽馬會跑馬地體育綜合大樓改建",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200454.htm",
+      "published_at": "2026-12-02T08:10:00.000Z"
+    },
+    {
+      "title": "環保署廚餘收集計劃已達致公共屋邨「一座一桶」（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026113000451.htm",
+      "published_at": "2026-12-02T08:05:00.000Z"
+    },
+    {
+      "title": "港匯指數",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200200.htm",
+      "published_at": "2026-12-02T07:45:00.000Z"
+    },
+    {
+      "title": "立法會一題：實現跨境人員及科研物資高效流動",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200316.htm",
+      "published_at": "2026-12-02T07:40:00.000Z"
+    },
+    {
+      "title": "日本進口水產的檢測情況",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200492.htm",
+      "published_at": "2026-12-02T07:40:00.000Z"
+    },
+    {
+      "title": "立法會四題：優化廣東院舍照顧服務計劃",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200322.htm",
+      "published_at": "2026-12-02T07:36:37.000Z"
+    },
+    {
+      "title": "立法會十二題：北部都會區收地及補償進度",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200431.htm",
+      "published_at": "2026-12-02T07:35:00.000Z"
+    },
+    {
+      "title": "溫暖的十一月",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200291.htm",
+      "published_at": "2026-12-02T07:30:00.000Z"
+    },
+    {
+      "title": "《陸上集體運輸系統條例草案》周五刊憲",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200403.htm",
+      "published_at": "2026-12-02T07:28:00.000Z"
+    },
+    {
+      "title": "立法會二十題：提升數碼競爭力及人工智能管治",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200312.htm",
+      "published_at": "2026-12-02T07:24:15.000Z"
+    },
+    {
+      "title": "環境及生態局局長會見傳媒談話內容（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200446.htm",
+      "published_at": "2026-12-02T07:16:00.000Z"
+    },
+    {
+      "title": "立法會：保安局局長動議二讀《定額罰款（消防）條例草案》發言全文（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200433.htm",
+      "published_at": "2026-12-02T07:14:00.000Z"
+    },
+    {
+      "title": "立法會：保安局局長動議二讀《2026年消防（修訂）條例草案》發言全文（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200429.htm",
+      "published_at": "2026-12-02T07:12:00.000Z"
+    },
+    {
+      "title": "立法會五題：加強推動都市固體廢物回收",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200412.htm",
+      "published_at": "2026-12-02T07:06:00.000Z"
+    },
+    {
+      "title": "​立法會十四題：優化新藥審批及准入機制",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200248.htm",
+      "published_at": "2026-12-02T07:00:00.000Z"
+    },
+    {
+      "title": "大型體育活動事務委員會向「WTT香港總決賽2026由恒生銀行呈獻」頒授「M」品牌認可",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200323.htm",
+      "published_at": "2026-12-02T07:00:00.000Z"
+    },
+    {
+      "title": "土地註冊處發表十一月份統計數字",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200335.htm",
+      "published_at": "2026-12-02T07:00:00.000Z"
+    },
+    {
+      "title": "立法會九題：確保高齡職業司機駕駛安全",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200269.htm",
+      "published_at": "2026-12-02T06:45:00.000Z"
+    },
+    {
+      "title": "​立法會：財經事務及庫務局局長動議二讀《2026年虛擬資產服務法例（修訂）條例草案》發言全文（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200402.htm",
+      "published_at": "2026-12-02T06:25:00.000Z"
+    },
+    {
+      "title": "立法會十題：加強青年理財教育",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120100466.htm",
+      "published_at": "2026-12-02T06:18:00.000Z"
+    },
+    {
+      "title": "立法會十三題：銀行凍結帳戶的機制",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200216.htm",
+      "published_at": "2026-12-02T06:18:00.000Z"
+    },
+    {
+      "title": "金管局、證監會、保監局及積金局呼籲市民提高警覺　嚴防資料外洩衍生的各類詐騙",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120100544.htm",
+      "published_at": "2026-12-02T06:00:00.000Z"
+    },
+    {
+      "title": "香港與泰國簽署懲教事務合作備忘錄（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200254.htm",
+      "published_at": "2026-12-02T05:40:00.000Z"
+    },
+    {
+      "title": "​立法會二題：推動醫療創新發展",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200364.htm",
+      "published_at": "2026-12-02T05:33:06.000Z"
+    },
+    {
+      "title": "立法會二十二題：爭取舉辦國家級展會",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200309.htm",
+      "published_at": "2026-12-02T04:50:00.000Z"
+    },
+    {
+      "title": "立法會：政務司司長提交回應《申訴專員年報2025／26》政府覆文致辭全文",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200355.htm",
+      "published_at": "2026-12-02T04:49:16.000Z"
+    },
+    {
+      "title": "招標承投香園圍邊境管制站鋪位租用權",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200262.htm",
+      "published_at": "2026-12-02T04:35:00.000Z"
+    },
+    {
+      "title": "立法會十七題：新資本投資者入境計劃",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120100518.htm",
+      "published_at": "2026-12-02T04:31:10.000Z"
+    },
+    {
+      "title": "政務司副司長出席立法會前廳交流會後會見傳媒談話內容（只有中文）（附圖／短片）",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200308.htm",
+      "published_at": "2026-12-02T04:24:00.000Z"
+    },
+    {
+      "title": "立法會八題：虛擬資產的會計及審計",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200251.htm",
+      "published_at": "2026-12-02T04:20:00.000Z"
+    },
+    {
+      "title": "立法會十六題：來港發展人才的就業情況",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200264.htm",
+      "published_at": "2026-12-02T04:10:00.000Z"
+    },
+    {
+      "title": "立法會十九題：支援離開兒童住宿照顧服務的青少年",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200256.htm",
+      "published_at": "2026-12-02T04:00:00.000Z"
+    },
+    {
+      "title": "立法會十一題：鄉郊邊緣的野豬滋擾問題",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200245.htm",
+      "published_at": "2026-12-02T03:50:00.000Z"
+    },
+    {
+      "title": "立法會七題：可供輪椅上落的低地台小巴",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200173.htm",
+      "published_at": "2026-12-02T03:25:00.000Z"
+    },
+    {
+      "title": "立法會十八題：優化電子學習模式",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200157.htm",
+      "published_at": "2026-12-02T03:22:00.000Z"
+    },
     {
       "title": "行政長官在2026年讀懂中國國際會議（廣州）開幕式及香港專題論壇致辭（只有中文）（附短片）",
       "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120100499.htm",
@@ -177,337 +507,7 @@
       "title": "寄往開曼群島的郵遞服務恢復正常",
       "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100422.htm",
       "published_at": "2026-12-01T06:26:00.000Z"
-    },
-    {
-      "title": "體育爭議解決高峰會展現香港優勢（附圖／短片）",
-      "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100382.htm",
-      "published_at": "2026-12-01T05:27:00.000Z"
-    },
-    {
-      "title": "​「大灣區跨境直通救護車試行計劃」雙向轉運安排即日起擴展至南沙（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100307.htm",
-      "published_at": "2026-12-01T04:45:00.000Z"
-    },
-    {
-      "title": "創新科技及工業局常任秘書長出席第四季「理大北都未來論壇」致辭（只有中文）（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100294.htm",
-      "published_at": "2026-12-01T04:15:00.000Z"
-    },
-    {
-      "title": "二○二七／二八學年內地高校招收香港中學文憑考試學生計劃報名安排",
-      "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100276.htm",
-      "published_at": "2026-12-01T04:02:00.000Z"
-    },
-    {
-      "title": "特區政府舉行行政長官反恐督導組第二次會議（附圖／短片）",
-      "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100318.htm",
-      "published_at": "2026-12-01T03:31:12.000Z"
-    },
-    {
-      "title": "​金融學院金融領袖計劃完成二○二六年北京交流團（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/01/P2026113000530.htm",
-      "published_at": "2026-12-01T03:17:06.000Z"
-    },
-    {
-      "title": "醫務衞生局恢復港怡醫院與醫健通的系統連接",
-      "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100237.htm",
-      "published_at": "2026-12-01T03:05:00.000Z"
-    },
-    {
-      "title": "職業安全及健康訓練課程現接受報名",
-      "url": "https://www.info.gov.hk/gia/general/202612/01/P2026113000338.htm",
-      "published_at": "2026-12-01T03:00:00.000Z"
-    },
-    {
-      "title": "政府建議更新玩具及兒童產品安全標準",
-      "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100180.htm",
-      "published_at": "2026-12-01T03:00:00.000Z"
-    },
-    {
-      "title": "本地聖誕郵件截郵日期",
-      "url": "https://www.info.gov.hk/gia/general/202612/01/P2026113000285.htm",
-      "published_at": "2026-12-01T02:00:00.000Z"
-    },
-    {
-      "title": "從經典愛情到當代武打電影：駐布魯塞爾經貿辦於法國三大洲電影展現香港電影多元魅力 （附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000714.htm",
-      "published_at": "2026-11-30T15:30:00.000Z"
-    },
-    {
-      "title": "香港藝術館大型展覽「物色對話」薈萃中西藝術瑰寶（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000222.htm",
-      "published_at": "2026-11-30T13:39:00.000Z"
-    },
-    {
-      "title": "衞生署正跟進卓健醫療網絡安全事件",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000677.htm",
-      "published_at": "2026-11-30T13:35:00.000Z"
-    },
-    {
-      "title": "醫務衞生局暫停卓健醫療與醫健通系統的連接",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000678.htm",
-      "published_at": "2026-11-30T13:31:00.000Z"
-    },
-    {
-      "title": "兩名入境旅客處理未完稅香煙罪成判囚（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000664.htm",
-      "published_at": "2026-11-30T13:14:00.000Z"
-    },
-    {
-      "title": "國際刑警組織第94屆全體大會在香港揭幕（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000639.htm",
-      "published_at": "2026-11-30T12:29:51.000Z"
-    },
-    {
-      "title": "​勞工處就屯門工業大廈維修地盤火警事故的跟進行動",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000649.htm",
-      "published_at": "2026-11-30T11:59:46.000Z"
-    },
-    {
-      "title": "投資推廣署率領商會及貿易專員考察北部都會區　促進環球投資合作（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000266.htm",
-      "published_at": "2026-11-30T11:30:00.000Z"
-    },
-    {
-      "title": "​食環署搗破北區非法屠宰場所（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000622.htm",
-      "published_at": "2026-11-30T11:30:00.000Z"
-    },
-    {
-      "title": "創新科技及工業局局長在有關加強防範資料外洩及網絡安全記者會開場發言（只有中文）（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000625.htm",
-      "published_at": "2026-11-30T11:15:00.000Z"
-    },
-    {
-      "title": "行政長官在明匯智庫成立十周年慶祝酒會致辭（只有中文）（附短片）",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026112700284.htm",
-      "published_at": "2026-11-30T11:00:00.000Z"
-    },
-    {
-      "title": "註冊中醫涉嫌處方未標示西藥成分的眼藥水被捕（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000578.htm",
-      "published_at": "2026-11-30T11:00:00.000Z"
-    },
-    {
-      "title": "立法會將審議《2026年僱員再培訓（修訂）條例草案》",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000593.htm",
-      "published_at": "2026-11-30T10:55:00.000Z"
-    },
-    {
-      "title": "​​十二月份公眾街市攤檔出租安排",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000563.htm",
-      "published_at": "2026-11-30T10:10:00.000Z"
-    },
-    {
-      "title": "加拿大和英國部分地區禽肉及禽類產品暫停進口",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000551.htm",
-      "published_at": "2026-11-30T09:45:00.000Z"
-    },
-    {
-      "title": "政府就提升公司和明示信託實益擁有權透明度的建議諮詢公眾",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000341.htm",
-      "published_at": "2026-11-30T09:30:00.000Z"
-    },
-    {
-      "title": "衞生署公布退伍軍人病個案最新情況",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000464.htm",
-      "published_at": "2026-11-30T09:30:00.000Z"
-    },
-    {
-      "title": "市區重建局董事會任命",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000457.htm",
-      "published_at": "2026-11-30T09:05:00.000Z"
-    },
-    {
-      "title": "二零二五年資訊及通訊、金融及保險、專業及商用服務業的業務表現及營運特色的主要統計數字",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000279.htm",
-      "published_at": "2026-11-30T08:30:00.000Z"
-    },
-    {
-      "title": "二零二五年進出口貿易、批發及零售業以及住宿及膳食服務業的業務表現及營運特色的主要統計數字",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000290.htm",
-      "published_at": "2026-11-30T08:30:00.000Z"
-    },
-    {
-      "title": "「香港標準行業分類」的修訂",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000296.htm",
-      "published_at": "2026-11-30T08:30:00.000Z"
-    },
-    {
-      "title": "政府首七個月（即截至二○二六年十月三十一日）的財務狀況",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000319.htm",
-      "published_at": "2026-11-30T08:30:00.000Z"
-    },
-    {
-      "title": "外匯基金資產負債表摘要及貨幣發行局帳目",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000463.htm",
-      "published_at": "2026-11-30T08:30:00.000Z"
-    },
-    {
-      "title": "國際儲備及外匯流動性數據",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000468.htm",
-      "published_at": "2026-11-30T08:30:00.000Z"
-    },
-    {
-      "title": "二○二六年十月住宅按揭統計調查結果",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000474.htm",
-      "published_at": "2026-11-30T08:30:00.000Z"
-    },
-    {
-      "title": "二○二六年十月份貨幣統計數字",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000478.htm",
-      "published_at": "2026-11-30T08:30:00.000Z"
-    },
-    {
-      "title": "日本進口水產的檢測情況",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000497.htm",
-      "published_at": "2026-11-30T08:20:00.000Z"
-    },
-    {
-      "title": "港匯指數",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000209.htm",
-      "published_at": "2026-11-30T08:00:00.000Z"
-    },
-    {
-      "title": "康文署「再遇灣區．精品巡禮」系列揭幕節目舞劇《詠春》明年一月上演（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000246.htm",
-      "published_at": "2026-11-30T07:45:00.000Z"
-    },
-    {
-      "title": "黃大仙致命交通意外",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000469.htm",
-      "published_at": "2026-11-30T07:21:45.000Z"
-    },
-    {
-      "title": "食安中心公布十月份食物安全報告",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026112700513.htm",
-      "published_at": "2026-11-30T07:00:00.000Z"
-    },
-    {
-      "title": "環保署公布十月份檢控數字",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000276.htm",
-      "published_at": "2026-11-30T07:00:00.000Z"
-    },
-    {
-      "title": "駐雅加達經貿辦在日惹亞洲電影節推廣香港創意人才（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026112800588.htm",
-      "published_at": "2026-11-30T06:45:00.000Z"
-    },
-    {
-      "title": "政府強化網絡安全措施　加強維護市民個人資料（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000332.htm",
-      "published_at": "2026-11-30T04:25:00.000Z"
-    },
-    {
-      "title": "教育局局長與師生共同見證神舟二十三號載人飛船返回艙成功着陸（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000269.htm",
-      "published_at": "2026-11-30T04:22:43.000Z"
-    },
-    {
-      "title": "​「SmartPLAY康體通」進行系統維護期間暫停服務",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000241.htm",
-      "published_at": "2026-11-30T04:00:00.000Z"
-    },
-    {
-      "title": "漁護署推出「四山」旅遊項目及「綠遊四山印記」活動即日展開（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000245.htm",
-      "published_at": "2026-11-30T04:00:00.000Z"
-    },
-    {
-      "title": "職途．無限中高齡招聘會提供逾二千一百個優質職位空缺",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026112700349.htm",
-      "published_at": "2026-11-30T03:00:00.000Z"
-    },
-    {
-      "title": "康文署流動圖書館三、七及九暫停服務",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000220.htm",
-      "published_at": "2026-11-30T03:00:00.000Z"
-    },
-    {
-      "title": "《香港天文台月曆2027》公開發售",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000242.htm",
-      "published_at": "2026-11-30T03:00:00.000Z"
-    },
-    {
-      "title": "運輸署邀請市民投票選出最佳顧客服務獎",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026112800484.htm",
-      "published_at": "2026-11-30T02:00:00.000Z"
-    },
-    {
-      "title": "數個泳灘懸掛紅旗",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000196.htm",
-      "published_at": "2026-11-30T01:35:50.000Z"
-    },
-    {
-      "title": "行政長官祝賀神舟二十三號載人飛行任務取得圓滿成功",
-      "url": "https://www.info.gov.hk/gia/general/202611/30/P2026112900502.htm",
-      "published_at": "2026-11-29T22:20:23.000Z"
-    },
-    {
-      "title": "​青衣南三級火警（三）",
-      "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900637.htm",
-      "published_at": "2026-11-29T14:35:43.000Z"
-    },
-    {
-      "title": "香港駐吉隆坡經濟貿易辦事處支持2026年檳城國際龍舟賽（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900453.htm",
-      "published_at": "2026-11-29T13:15:00.000Z"
-    },
-    {
-      "title": "懲教人員制止在囚人士襲擊職員",
-      "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900578.htm",
-      "published_at": "2026-11-29T12:15:00.000Z"
-    },
-    {
-      "title": "康文署「粵劇日2026」今日順利舉行　展示傳承新力量（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112700677.htm",
-      "published_at": "2026-11-29T11:45:00.000Z"
-    },
-    {
-      "title": "​青衣南三級火警（二）",
-      "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900570.htm",
-      "published_at": "2026-11-29T11:40:00.000Z"
-    },
-    {
-      "title": "香港海關於機場偵破一宗旅客販毒案件（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900520.htm",
-      "published_at": "2026-11-29T11:05:00.000Z"
-    },
-    {
-      "title": "青衣火警特別通知",
-      "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900548.htm",
-      "published_at": "2026-11-29T11:01:11.000Z"
-    },
-    {
-      "title": "青衣南三級火警",
-      "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900507.htm",
-      "published_at": "2026-11-29T10:21:00.000Z"
-    },
-    {
-      "title": "銀線灣泳灘懸掛紅旗",
-      "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900368.htm",
-      "published_at": "2026-11-29T06:29:00.000Z"
-    },
-    {
-      "title": "行政長官主持第二日二○二六年度勳銜頒授典禮（附短片）",
-      "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112700336.htm",
-      "published_at": "2026-11-29T04:27:00.000Z"
-    },
-    {
-      "title": "勞工及福利局局長會見傳媒談話內容（只有中文）",
-      "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900298.htm",
-      "published_at": "2026-11-29T04:23:00.000Z"
-    },
-    {
-      "title": "清水灣第二灣泳灘懸掛紅旗",
-      "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900306.htm",
-      "published_at": "2026-11-29T04:06:00.000Z"
-    },
-    {
-      "title": "酒牌局周二舉行會議",
-      "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112700491.htm",
-      "published_at": "2026-11-29T03:00:00.000Z"
     }
   ],
-  "content_hash": "d6decb338b2b0e38d71d238f4af90775114cdac23d6560bd8f1a351c4f4ded49"
+  "content_hash": "7c63df0cf774bdf0d93b8756b4fe0f9d8954f5cc4ed1e48cd9bab38632f0a352"
 }
