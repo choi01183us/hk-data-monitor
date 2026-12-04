@@ -5,9 +5,14 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-04T15:16:25.984Z",
-  "updated_at": "2026-12-04T14:03:00.000Z",
+  "fetched_at": "2026-12-04T22:41:26.171Z",
+  "updated_at": "2026-12-04T22:00:00.000Z",
   "records": [
+    {
+      "title": "分區賣旗日",
+      "url": "https://www.info.gov.hk/gia/general/202612/05/P2026120300261.htm",
+      "published_at": "2026-12-04T22:00:00.000Z"
+    },
     {
       "title": "文創處資助的第四屆「想創你未來—初創作家出版資助計劃」公布結果（附圖）",
       "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120400706.htm",
@@ -502,12 +507,7 @@
       "title": "立法會二十一題：香港賽馬會跑馬地體育綜合大樓改建",
       "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200454.htm",
       "published_at": "2026-12-02T08:10:00.000Z"
-    },
-    {
-      "title": "環保署廚餘收集計劃已達致公共屋邨「一座一桶」（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026113000451.htm",
-      "published_at": "2026-12-02T08:05:00.000Z"
     }
   ],
-  "content_hash": "e451fbc5ceb0c05a8b59c84a5e826070a96bc43216e2037b4e973a629fdd0c55"
+  "content_hash": "34d6ddeaecc0269adae14899ddaacbf879ca483f040146c937b0a8b24975b501"
 }
