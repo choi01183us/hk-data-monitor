@@ -5,9 +5,39 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-05T18:21:32.386Z",
-  "updated_at": "2026-12-05T12:55:48.000Z",
+  "fetched_at": "2026-12-06T08:03:11.263Z",
+  "updated_at": "2026-12-06T07:30:04.000Z",
   "records": [
+    {
+      "title": "財政司司長出席「選擇資訊通」流動應用程式啟動禮致辭（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600417.htm",
+      "published_at": "2026-12-06T07:30:04.000Z"
+    },
+    {
+      "title": "文化體育及旅遊局局長出席香港殘奧日2026開幕典禮致辭（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600372.htm",
+      "published_at": "2026-12-06T06:10:38.000Z"
+    },
+    {
+      "title": "財政司司長率團訪問西安、重慶和成都",
+      "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600276.htm",
+      "published_at": "2026-12-06T03:30:00.000Z"
+    },
+    {
+      "title": "酒牌局周二舉行會議",
+      "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120400564.htm",
+      "published_at": "2026-12-06T03:00:00.000Z"
+    },
+    {
+      "title": "中九龍繞道全線通車　交通大致暢順（附圖／短片）",
+      "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120500521.htm",
+      "published_at": "2026-12-06T02:45:31.000Z"
+    },
+    {
+      "title": "徵心製造　協作有道",
+      "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120400533.htm",
+      "published_at": "2026-12-06T02:00:00.000Z"
+    },
     {
       "title": "​水務署公布資訊保安事故",
       "url": "https://www.info.gov.hk/gia/general/202612/05/P2026120500613.htm",
@@ -477,37 +507,7 @@
       "title": "立法會：勞工及福利局局長就「全面加強支援照顧者」動議辯論開場發言（只有中文）",
       "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200624.htm",
       "published_at": "2026-12-02T09:48:00.000Z"
-    },
-    {
-      "title": "政府欣悉醫委會就科大擬開辦醫學課程給予臨時認證",
-      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200550.htm",
-      "published_at": "2026-12-02T09:35:00.000Z"
-    },
-    {
-      "title": "立法會：勞工及福利局局長就《2026年僱員再培訓（修訂）條例草案》全體委員會審議階段動議修正案發言全文（只有中文）",
-      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200591.htm",
-      "published_at": "2026-12-02T09:28:00.000Z"
-    },
-    {
-      "title": "立法會：勞工及福利局局長《2026年僱員再培訓（修訂）條例草案》恢復二讀辯論發言全文（只有中文）",
-      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200584.htm",
-      "published_at": "2026-12-02T09:26:00.000Z"
-    },
-    {
-      "title": "立法會六題：規管學童使用社交媒體及人工智能",
-      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200521.htm",
-      "published_at": "2026-12-02T09:08:00.000Z"
-    },
-    {
-      "title": "律政司副司長在2026年讀懂中國國際會議（廣州）致辭（只有中文）（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200560.htm",
-      "published_at": "2026-12-02T09:05:00.000Z"
-    },
-    {
-      "title": "五年期港元特區政府機構債券透過重開進行投標的結果",
-      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200572.htm",
-      "published_at": "2026-12-02T09:05:00.000Z"
     }
   ],
-  "content_hash": "d0e1808a5505fa2ab466af0677fbefb0be0e1bfd09850663ef41fb9ffd0dbf9e"
+  "content_hash": "8a9bd5028696a8915f4037d9ad6a4502fd6ca3f8d263615a316b003c46165aae"
 }
