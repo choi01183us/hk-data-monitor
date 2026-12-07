@@ -6,8 +6,8 @@
   "licence": "data.gov.hk 使用條款；香港機場管理局版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
   "requested_date": "2026-12-06",
-  "fetched_at": "2026-12-06T18:09:00.505Z",
-  "updated_at": "2026-12-06T18:08:04.000Z",
+  "fetched_at": "2026-12-07T00:34:10.715Z",
+  "updated_at": "2026-12-07T00:32:44.000Z",
   "records": [
     {
       "direction": "arrival",
@@ -574,7 +574,7 @@
           "airline": "CPA"
         }
       ],
-      "status": "預計 15:20 (07/12/2026)",
+      "status": "預計 15:09 (07/12/2026)",
       "statusCode": null
     },
     {
@@ -8526,7 +8526,7 @@
           "airline": "CCA"
         }
       ],
-      "status": "著陸於 23:49",
+      "status": "到閘口 00:12 (07/12/2026)",
       "statusCode": null
     },
     {
@@ -9055,7 +9055,7 @@
           "airline": "ASA"
         }
       ],
-      "status": "著陸於 23:51",
+      "status": "到閘口 00:16 (07/12/2026)",
       "statusCode": null
     },
     {
@@ -9111,7 +9111,7 @@
           "airline": "CCA"
         }
       ],
-      "status": "預計 00:47 (07/12/2026)",
+      "status": "到閘口 00:59 (07/12/2026)",
       "statusCode": null
     },
     {
@@ -9375,7 +9375,7 @@
           "airline": "HKE"
         }
       ],
-      "status": "著陸於 00:01 (07/12/2026)",
+      "status": "到閘口 00:12 (07/12/2026)",
       "statusCode": null
     },
     {
@@ -9391,7 +9391,7 @@
           "airline": "JJP"
         }
       ],
-      "status": "預計 00:09 (07/12/2026)",
+      "status": "到閘口 00:31 (07/12/2026)",
       "statusCode": null
     },
     {
@@ -9475,7 +9475,7 @@
           "airline": "ALK"
         }
       ],
-      "status": "著陸於 00:04 (07/12/2026)",
+      "status": "到閘口 00:13 (07/12/2026)",
       "statusCode": null
     },
     {
@@ -9527,7 +9527,7 @@
           "airline": "HGB"
         }
       ],
-      "status": "預計 01:33 (07/12/2026)",
+      "status": "到閘口 01:42 (07/12/2026)",
       "statusCode": null
     },
     {
@@ -18960,5 +18960,5 @@
       "statusCode": null
     }
   ],
-  "content_hash": "60590f734a45eb79bdadafa5b32c46ed221d861a9008f988ad1ac4206b507a43"
+  "content_hash": "d3a916b7265e340497c30b1d79f39f072bb8ec98cc59a9d20fc1df5a1d8341a8"
 }
