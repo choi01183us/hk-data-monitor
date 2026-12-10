@@ -5,9 +5,44 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-09T11:54:32.559Z",
-  "updated_at": "2026-12-09T11:15:00.000Z",
+  "fetched_at": "2026-12-10T03:31:27.429Z",
+  "updated_at": "2026-12-10T03:23:00.000Z",
   "records": [
+    {
+      "title": "立法會：醫務衞生局局長在全體委員會審議階段就《2026年醫生註冊（修訂）條例草案》動議修正案發言（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/10/P2026121000251.htm",
+      "published_at": "2026-12-10T03:23:00.000Z"
+    },
+    {
+      "title": "財政司司長在重慶出席「渝港攜手‧揚帆啓航」伴航內地企業走向全球圓桌交流會致辭（只有中文）（附圖／短片）",
+      "url": "https://www.info.gov.hk/gia/general/202612/10/P2026121000207.htm",
+      "published_at": "2026-12-10T02:58:00.000Z"
+    },
+    {
+      "title": "立法會：醫務衞生局局長就恢復二讀辯論《2026年醫生註冊（修訂）條例草案》發言（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/10/P2026121000231.htm",
+      "published_at": "2026-12-10T02:41:27.000Z"
+    },
+    {
+      "title": "立法會：勞工及福利局局長就「優化『平安三寶』執行及推廣機制」動議辯論開場發言（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/10/P2026121000216.htm",
+      "published_at": "2026-12-10T02:16:02.000Z"
+    },
+    {
+      "title": "銀線灣泳灘懸掛紅旗",
+      "url": "https://www.info.gov.hk/gia/general/202612/10/P2026121000187.htm",
+      "published_at": "2026-12-10T01:23:25.000Z"
+    },
+    {
+      "title": "調整基本利率",
+      "url": "https://www.info.gov.hk/gia/general/202612/10/P2026121000163.htm",
+      "published_at": "2026-12-10T00:26:38.000Z"
+    },
+    {
+      "title": "香港海關檢獲懷疑受管制屬瀕危物種的活龜（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900825.htm",
+      "published_at": "2026-12-09T14:25:00.000Z"
+    },
     {
       "title": "火鍋食物專題調查結果滿意（附圖）",
       "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120800301.htm",
@@ -472,42 +507,7 @@
       "title": "行政長官會同行政會議審議專營巴士營辦商加價申請",
       "url": "https://www.info.gov.hk/gia/general/202612/08/P2026120800381.htm",
       "published_at": "2026-12-08T07:00:00.000Z"
-    },
-    {
-      "title": "星光大道部分路段暫停開放",
-      "url": "https://www.info.gov.hk/gia/general/202612/08/P2026120800251.htm",
-      "published_at": "2026-12-08T06:30:00.000Z"
-    },
-    {
-      "title": "教育局「一分鐘拍住上」親子任務挑戰賽網上投票開始",
-      "url": "https://www.info.gov.hk/gia/general/202612/08/P2026120800192.htm",
-      "published_at": "2026-12-08T06:00:00.000Z"
-    },
-    {
-      "title": "行政長官出席香港經濟峰會2027致辭（只有中文）（附圖／短片）",
-      "url": "https://www.info.gov.hk/gia/general/202612/08/P2026120800358.htm",
-      "published_at": "2026-12-08T05:27:00.000Z"
-    },
-    {
-      "title": "香港海關提醒市民留意四款不安全摺枱（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/08/P2026120800324.htm",
-      "published_at": "2026-12-08T04:47:39.000Z"
-    },
-    {
-      "title": "衞生署承辦「全球醫療器械法規協調會」第30屆周年會議暨技術委員會會議　彰顯香港國際醫療創新樞紐地位（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/08/P2026120800244.htm",
-      "published_at": "2026-12-08T04:22:00.000Z"
-    },
-    {
-      "title": "巴西鬼馬劇團《搗蛋四人組》明年一月首度來港　把枯燥日常變爆笑歷險（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/08/P2026120700541.htm",
-      "published_at": "2026-12-08T03:00:00.000Z"
-    },
-    {
-      "title": "氫能源跨部門工作小組原則上同意多一項氫燃料技術試驗項目",
-      "url": "https://www.info.gov.hk/gia/general/202612/08/P2026120700580.htm",
-      "published_at": "2026-12-08T03:00:00.000Z"
     }
   ],
-  "content_hash": "bc45d84a1c0b88a2385940cc4aa1bde37b60e46ec088e611b789bbfbd57c67a7"
+  "content_hash": "b4fe885a0e411afaf6386489cc2cb618d6e91907330de563816ce63db8baeecd"
 }
