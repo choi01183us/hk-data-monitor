@@ -6,8 +6,8 @@
   "licence": "data.gov.hk 使用條款；香港機場管理局版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
   "requested_date": "2026-12-12",
-  "fetched_at": "2026-12-12T22:39:25.990Z",
-  "updated_at": "2026-12-12T22:38:18.000Z",
+  "fetched_at": "2026-12-13T13:46:58.890Z",
+  "updated_at": "2026-12-13T13:20:31.000Z",
   "records": [
     {
       "direction": "arrival",
@@ -10770,7 +10770,7 @@
           "airline": "AIC"
         }
       ],
-      "status": "預計 18:30 (13/12/2026)",
+      "status": "啟航 19:03 (13/12/2026)",
       "statusCode": null
     },
     {
@@ -18594,5 +18594,5 @@
       "statusCode": null
     }
   ],
-  "content_hash": "8988eb33e98ff43c0eb7353138fa492b4f944f8c64196eb9707d12143e01a716"
+  "content_hash": "8c1d851e6bf0bba0ad6c86685558e82a9a1515d3f819e929cd873e595d8a3200"
 }
