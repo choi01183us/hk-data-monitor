@@ -5,9 +5,159 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-15T23:43:22.935Z",
-  "updated_at": "2026-12-15T13:30:57.000Z",
+  "fetched_at": "2026-12-16T11:54:12.327Z",
+  "updated_at": "2026-12-16T11:45:00.000Z",
   "records": [
+    {
+      "title": "日前公布的兒童流感嚴重個案患者病逝",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600554.htm",
+      "published_at": "2026-12-16T11:45:00.000Z"
+    },
+    {
+      "title": "男子非法進口及殘酷對待瀕危龜隻及蜥蜴被判入獄20個月（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600576.htm",
+      "published_at": "2026-12-16T11:20:00.000Z"
+    },
+    {
+      "title": "廣華醫院耐藥性金黃葡萄球菌個案組群",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600535.htm",
+      "published_at": "2026-12-16T10:25:00.000Z"
+    },
+    {
+      "title": "​香港海關在啟德世運道「簡約公屋」進行跨部門反私煙宣傳活動（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600250.htm",
+      "published_at": "2026-12-16T10:15:00.000Z"
+    },
+    {
+      "title": "衞生防護中心調查猴痘確診個案",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600516.htm",
+      "published_at": "2026-12-16T10:15:00.000Z"
+    },
+    {
+      "title": "香港海關於機場檢獲約一百四十萬元懷疑大麻花（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600527.htm",
+      "published_at": "2026-12-16T10:15:00.000Z"
+    },
+    {
+      "title": "優化香港居民使用e-道服務的安排",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600433.htm",
+      "published_at": "2026-12-16T09:45:00.000Z"
+    },
+    {
+      "title": "香港海關、國家海關總署緝私局及澳洲邊境執法局聯合行動瓦解跨國私煙走私集團並檢獲約一億支私煙（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600492.htm",
+      "published_at": "2026-12-16T09:40:00.000Z"
+    },
+    {
+      "title": "衞生防護中心調查兩宗懷疑因享用火鍋而一氧化碳中毒的個案",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600445.htm",
+      "published_at": "2026-12-16T09:15:00.000Z"
+    },
+    {
+      "title": "康文署公布首批「香港非物質文化遺產代表作名錄」項目傳承人",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600278.htm",
+      "published_at": "2026-12-16T08:50:00.000Z"
+    },
+    {
+      "title": "​政府公布啟德智慧綠色集體運輸系統招標結果（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600465.htm",
+      "published_at": "2026-12-16T08:33:27.000Z"
+    },
+    {
+      "title": "《主題性住戶統計調查第88號報告書》出版",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600263.htm",
+      "published_at": "2026-12-16T08:30:00.000Z"
+    },
+    {
+      "title": "食安中心呼籲市民不要食用一批預先包裝冷藏珊瑚蚌",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600437.htm",
+      "published_at": "2026-12-16T08:25:00.000Z"
+    },
+    {
+      "title": "政務司司長出席設立第二個港澳青少年愛國主義教育基地儀式（附圖／短片）",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600388.htm",
+      "published_at": "2026-12-16T08:03:00.000Z"
+    },
+    {
+      "title": "港匯指數",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600189.htm",
+      "published_at": "2026-12-16T08:00:00.000Z"
+    },
+    {
+      "title": "日本進口水產的檢測情況",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600413.htm",
+      "published_at": "2026-12-16T07:26:00.000Z"
+    },
+    {
+      "title": "委任賑災基金諮詢委員會委員",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600248.htm",
+      "published_at": "2026-12-16T07:00:00.000Z"
+    },
+    {
+      "title": "​二○二七年一月至三月車牌號碼網上拍賣",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600370.htm",
+      "published_at": "2026-12-16T07:00:00.000Z"
+    },
+    {
+      "title": "尋回荃灣失蹤男子",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600361.htm",
+      "published_at": "2026-12-16T05:43:22.000Z"
+    },
+    {
+      "title": "創新科技及工業局常任秘書長出席香港創科發展協會第五屆理事會就職典禮致辭（只有中文）（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600264.htm",
+      "published_at": "2026-12-16T05:20:00.000Z"
+    },
+    {
+      "title": "政務司司長在延安市出席設立港澳青少年愛國主義教育基地儀式後會見傳媒談話內容（只有中文）（附圖／短片）",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600314.htm",
+      "published_at": "2026-12-16T04:58:00.000Z"
+    },
+    {
+      "title": "運輸署自動駕駛車輛應用促進工作組召開第四次會議",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600280.htm",
+      "published_at": "2026-12-16T04:40:00.000Z"
+    },
+    {
+      "title": "緊急警示系統測試將於明年一月六日舉行",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600206.htm",
+      "published_at": "2026-12-16T04:35:00.000Z"
+    },
+    {
+      "title": "香港年金公司與樂善堂攜手舉辦公眾教育活動　推廣退休規劃資訊（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600246.htm",
+      "published_at": "2026-12-16T04:15:00.000Z"
+    },
+    {
+      "title": "香港公共圖書館聖誕及元旦期間開放時間",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600229.htm",
+      "published_at": "2026-12-16T04:00:00.000Z"
+    },
+    {
+      "title": "大埔太和路／翠樂街對角行人過路處啓用　節省步行時間（附圖／短片）",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121500520.htm",
+      "published_at": "2026-12-16T03:35:00.000Z"
+    },
+    {
+      "title": "香港花卉展覽學生繪畫比賽歡迎學校及大專生報名參加",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121500513.htm",
+      "published_at": "2026-12-16T03:00:00.000Z"
+    },
+    {
+      "title": "​政務司司長在延安市出席設立港澳青少年愛國主義教育基地儀式致辭（只有中文）（附圖／短片）",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600213.htm",
+      "published_at": "2026-12-16T02:20:00.000Z"
+    },
+    {
+      "title": "銀線灣泳灘及清水灣第二灣泳灘懸掛紅旗",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600194.htm",
+      "published_at": "2026-12-16T01:27:25.000Z"
+    },
+    {
+      "title": "賽馬日跑馬地特別交通措施",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600191.htm",
+      "published_at": "2026-12-16T01:08:47.000Z"
+    },
     {
       "title": "警方呼籲市民提供荃灣失蹤男子消息（附圖）",
       "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500700.htm",
@@ -357,157 +507,7 @@
       "title": "行政長官出席中共二十屆五中全會精神宣講會開場發言（只有中文）（附圖／短片）",
       "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400245.htm",
       "published_at": "2026-12-14T02:19:44.000Z"
-    },
-    {
-      "title": "​香港代表於2026亞太資訊及通訊科技大獎贏得14個獎項（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300795.htm",
-      "published_at": "2026-12-13T15:59:00.000Z"
-    },
-    {
-      "title": "康文署就深水埗運動場事件的回應",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300757.htm",
-      "published_at": "2026-12-13T14:09:14.000Z"
-    },
-    {
-      "title": "勞工處高度關注今日在深水埗發生的致命工作意外",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300704.htm",
-      "published_at": "2026-12-13T12:45:00.000Z"
-    },
-    {
-      "title": "食環署高度關注東區一宗人類感染大鼠戊型肝炎個案　即時展開片區排查及源頭治理（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300625.htm",
-      "published_at": "2026-12-13T10:47:00.000Z"
-    },
-    {
-      "title": "斧山道游泳池暫時關閉",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300597.htm",
-      "published_at": "2026-12-13T10:00:00.000Z"
-    },
-    {
-      "title": "香港駐吉隆坡經濟貿易辦事處支持二○二六年檳城大橋國際馬拉松（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300346.htm",
-      "published_at": "2026-12-13T09:03:00.000Z"
-    },
-    {
-      "title": "政務司司長出席香港島各界聯合會傑出義工嘉許典禮致辭（只有中文）（附圖／短片）",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300497.htm",
-      "published_at": "2026-12-13T07:36:00.000Z"
-    },
-    {
-      "title": "勞工處調查深水埗致命工作意外",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300464.htm",
-      "published_at": "2026-12-13T06:40:00.000Z"
-    },
-    {
-      "title": "香港海關檢獲懷疑受管制屬瀕危物種的活龜（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300358.htm",
-      "published_at": "2026-12-13T04:20:00.000Z"
-    },
-    {
-      "title": "《財政預算案》公眾諮詢正式展開",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300332.htm",
-      "published_at": "2026-12-13T04:00:00.000Z"
-    },
-    {
-      "title": "香港駐紐約經貿辦推廣香港作為美國烈酒業務門戶（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300286.htm",
-      "published_at": "2026-12-13T03:23:00.000Z"
-    },
-    {
-      "title": "酒牌局周二舉行會議",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121000270.htm",
-      "published_at": "2026-12-13T03:00:00.000Z"
-    },
-    {
-      "title": "科技賦能　居家復健",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121100601.htm",
-      "published_at": "2026-12-13T02:00:00.000Z"
-    },
-    {
-      "title": "僱主／承建商及僱員須注意在暴雨下工作時的電力安全",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300260.htm",
-      "published_at": "2026-12-13T01:52:05.000Z"
-    },
-    {
-      "title": "渠務署籲請市民報告水浸",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300257.htm",
-      "published_at": "2026-12-13T01:51:48.000Z"
-    },
-    {
-      "title": "銀線灣泳灘及清水灣第二灣泳灘懸掛紅旗",
-      "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300218.htm",
-      "published_at": "2026-12-13T01:13:00.000Z"
-    },
-    {
-      "title": "​一名入境旅客進口未完稅香煙及另類吸煙產品罪成判囚（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200543.htm",
-      "published_at": "2026-12-12T11:25:00.000Z"
-    },
-    {
-      "title": "​香港海關於機場偵破兩宗入境旅客販毒案件（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200519.htm",
-      "published_at": "2026-12-12T10:40:00.000Z"
-    },
-    {
-      "title": "「樓宇安全周2026」今日展開（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121100612.htm",
-      "published_at": "2026-12-12T09:15:00.000Z"
-    },
-    {
-      "title": "兩名男子因非法進口另類吸煙產品分別被判監三個月",
-      "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200356.htm",
-      "published_at": "2026-12-12T07:15:00.000Z"
-    },
-    {
-      "title": "珊瑚礁普查2026結果公布（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121100278.htm",
-      "published_at": "2026-12-12T06:30:00.000Z"
-    },
-    {
-      "title": "冬季防災應急巡禮暨消防處卓越「樓宇應急同行伙伴」頒獎典禮圓滿舉行（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121100311.htm",
-      "published_at": "2026-12-12T06:02:00.000Z"
-    },
-    {
-      "title": "​醫務衞生局局長會見傳媒談瑪麗醫院新臨床大樓和未經註冊藥物針劑療程",
-      "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200311.htm",
-      "published_at": "2026-12-12T05:50:47.000Z"
-    },
-    {
-      "title": "衞生防護中心調查一宗人類感染大鼠戊型肝炎個案（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm",
-      "published_at": "2026-12-12T05:00:00.000Z"
-    },
-    {
-      "title": "行政長官參觀第60屆工展會後會見傳媒談話內容（只有中文）（附圖／短片）",
-      "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200312.htm",
-      "published_at": "2026-12-12T04:45:00.000Z"
-    },
-    {
-      "title": "財經事務及庫務局局長談金融機構網絡安全",
-      "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200246.htm",
-      "published_at": "2026-12-12T03:26:07.000Z"
-    },
-    {
-      "title": "銀線灣泳灘及清水灣第二灣泳灘懸掛紅旗",
-      "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200197.htm",
-      "published_at": "2026-12-12T02:00:00.000Z"
-    },
-    {
-      "title": "全港賣旗日",
-      "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121100345.htm",
-      "published_at": "2026-12-11T22:00:00.000Z"
-    },
-    {
-      "title": "香港特區立法會強烈不滿和堅決反對美國「國會及行政當局中國委員會」報告",
-      "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100835.htm",
-      "published_at": "2026-12-11T15:55:06.000Z"
-    },
-    {
-      "title": "特區政府強烈不滿和反對美國「國會及行政當局中國委員會」報告",
-      "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100830.htm",
-      "published_at": "2026-12-11T15:40:17.000Z"
     }
   ],
-  "content_hash": "e8c5ed09714bbb0c4f79e4a6ed421bd4de4fffda23fbb30a7a96baf39c87347f"
+  "content_hash": "1d7ad6424d176033f617170fa326bd1d3885be056b3d7f310c4ca3d5e0e628bc"
 }
