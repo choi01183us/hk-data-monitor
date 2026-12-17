@@ -5,9 +5,14 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-17T18:01:01.571Z",
-  "updated_at": "2026-12-17T13:45:00.000Z",
+  "fetched_at": "2026-12-17T22:24:52.470Z",
+  "updated_at": "2026-12-17T18:50:00.000Z",
   "records": [
+    {
+      "title": "特區政府強烈不滿和反對美國「國會及行政當局中國委員會」報告",
+      "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800079.htm",
+      "published_at": "2026-12-17T18:50:00.000Z"
+    },
     {
       "title": "文創處資助「設計創業家計劃」舉行啓動禮（附圖）",
       "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700412.htm",
@@ -502,12 +507,7 @@
       "title": "音樂事務處「外展音樂短期課程」招生",
       "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500236.htm",
       "published_at": "2026-12-15T03:30:00.000Z"
-    },
-    {
-      "title": "羈留者在公立醫院因病不治",
-      "url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500269.htm",
-      "published_at": "2026-12-15T03:20:00.000Z"
     }
   ],
-  "content_hash": "da6837a75af13a6b27f01bbba05d4a0e24396c2a60a13c62ca3fc436bd76d145"
+  "content_hash": "bc2e78d0512afc249b5a01d9ec90efee7be83749d03f0cf0744776651f1d5c5c"
 }

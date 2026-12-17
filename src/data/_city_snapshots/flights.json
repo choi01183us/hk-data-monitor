@@ -6,8 +6,8 @@
   "licence": "data.gov.hk 使用條款；香港機場管理局版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
   "requested_date": "2026-12-17",
-  "fetched_at": "2026-12-17T18:01:03.854Z",
-  "updated_at": "2026-12-17T18:00:06.000Z",
+  "fetched_at": "2026-12-17T22:24:55.289Z",
+  "updated_at": "2026-12-17T22:21:43.000Z",
   "records": [
     {
       "direction": "arrival",
@@ -9354,7 +9354,7 @@
           "airline": "EVA"
         }
       ],
-      "status": "預計 01:49 (18/12/2026)",
+      "status": "到閘口 01:54 (18/12/2026)",
       "statusCode": null
     },
     {
@@ -18970,5 +18970,5 @@
       "statusCode": null
     }
   ],
-  "content_hash": "0f67d72f333bc049c06ecb412d3e6c36a76df53927bf2a8ad204600790f3c44b"
+  "content_hash": "c28ebdca2e8d8690d65cef2fe54334d483735167ea3fa9fd39573f648eccfd5d"
 }
