@@ -5,9 +5,14 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-16T21:20:55.923Z",
-  "updated_at": "2026-12-16T13:59:00.000Z",
+  "fetched_at": "2026-12-17T01:53:56.303Z",
+  "updated_at": "2026-12-17T01:40:00.000Z",
   "records": [
+    {
+      "title": "銀線灣泳灘及清水灣第二灣泳灘懸掛紅旗",
+      "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700205.htm",
+      "published_at": "2026-12-17T01:40:00.000Z"
+    },
     {
       "title": "醫務衞生局局長視察瑪麗醫院新臨床大樓（附圖）",
       "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600649.htm",
@@ -494,11 +499,6 @@
       "published_at": "2026-12-14T04:00:00.000Z"
     },
     {
-      "title": "低碳綠色科研基金第六輪申請批出兩個項目及接受第七輪申請",
-      "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121100468.htm",
-      "published_at": "2026-12-14T03:00:00.000Z"
-    },
-    {
       "title": "兩名共同業主屢不遵從清拆令被判罰款逾十一萬元",
       "url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400250.htm",
       "published_at": "2026-12-14T03:00:00.000Z"
@@ -509,5 +509,5 @@
       "published_at": "2026-12-14T03:00:00.000Z"
     }
   ],
-  "content_hash": "f86706dfefc63f3241602b7ccf35efea5f5d04bf021506e7d9f7a3e3950b366e"
+  "content_hash": "773da09469ddfa172272370d28943666b50f661dceade4f8e70afdb0756e50d1"
 }
