@@ -5,9 +5,14 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-18T13:14:58.761Z",
-  "updated_at": "2026-12-18T12:40:00.000Z",
+  "fetched_at": "2026-12-18T19:59:00.189Z",
+  "updated_at": "2026-12-18T13:20:02.000Z",
   "records": [
+    {
+      "title": "樓宇維修支援及服務局為驗樓顧問服務定期合約進行招標",
+      "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800801.htm",
+      "published_at": "2026-12-18T13:20:02.000Z"
+    },
     {
       "title": "醫務衞生局通報及跟進轄下研究基金秘書處系統保安事件",
       "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800763.htm",
@@ -502,12 +507,7 @@
       "title": "男子非法進口及殘酷對待瀕危龜隻及蜥蜴被判入獄20個月（附圖）",
       "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600576.htm",
       "published_at": "2026-12-16T11:20:00.000Z"
-    },
-    {
-      "title": "廣華醫院耐藥性金黃葡萄球菌個案組群",
-      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600535.htm",
-      "published_at": "2026-12-16T10:25:00.000Z"
     }
   ],
-  "content_hash": "40dd656b27fbe353b5aa1271e6c77bbb788d57046f4cb1186c7a8a36154d17d9"
+  "content_hash": "64f0dc566a1ff435cd939abd1a515c507defd9d0711d013ab7e87de9e66d7142"
 }
