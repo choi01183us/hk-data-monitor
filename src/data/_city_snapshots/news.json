@@ -5,9 +5,14 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-18T19:59:00.189Z",
-  "updated_at": "2026-12-18T13:20:02.000Z",
+  "fetched_at": "2026-12-19T00:51:05.514Z",
+  "updated_at": "2026-12-18T22:00:00.000Z",
   "records": [
+    {
+      "title": "分區賣旗日",
+      "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121700267.htm",
+      "published_at": "2026-12-18T22:00:00.000Z"
+    },
     {
       "title": "樓宇維修支援及服務局為驗樓顧問服務定期合約進行招標",
       "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800801.htm",
@@ -502,12 +507,7 @@
       "title": "日前公布的兒童流感嚴重個案患者病逝",
       "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600554.htm",
       "published_at": "2026-12-16T11:45:00.000Z"
-    },
-    {
-      "title": "男子非法進口及殘酷對待瀕危龜隻及蜥蜴被判入獄20個月（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600576.htm",
-      "published_at": "2026-12-16T11:20:00.000Z"
     }
   ],
-  "content_hash": "64f0dc566a1ff435cd939abd1a515c507defd9d0711d013ab7e87de9e66d7142"
+  "content_hash": "b2c215d4d972bf11fe89cc4fcc71ce56ed6e8a00df7cdb75c6b638b01e2e43e7"
 }
