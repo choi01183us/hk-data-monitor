@@ -5,9 +5,14 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-20T12:46:54.226Z",
-  "updated_at": "2026-12-20T10:55:00.000Z",
+  "fetched_at": "2026-12-21T00:39:46.249Z",
+  "updated_at": "2026-12-20T22:45:24.000Z",
   "records": [
+    {
+      "title": "僱主及僱員在寒冷天氣應採取預防措施",
+      "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122000772.htm",
+      "published_at": "2026-12-20T22:45:24.000Z"
+    },
     {
       "title": "衞生防護中心錄得一宗兒童感染流感嚴重個案",
       "url": "https://www.info.gov.hk/gia/general/202612/20/P2026122000529.htm",
@@ -502,12 +507,7 @@
       "title": "留學香港專班舉行第三次會議（附圖）",
       "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700251.htm",
       "published_at": "2026-12-17T09:52:00.000Z"
-    },
-    {
-      "title": "勞工及福利局局長在僱員再培訓局升格及AI技能提升計劃簡介會暨騰訊合作備忘錄儀式致辭（只有中文）",
-      "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700482.htm",
-      "published_at": "2026-12-17T09:12:00.000Z"
     }
   ],
-  "content_hash": "09c03c5a9e1302432a375c64b4c80348f5e6a28cfccb61eca446510476215d30"
+  "content_hash": "e994dfd3bf8b4a657832decf1ba5b1d2309669666cecb4708e0953e4e8ebd4de"
 }

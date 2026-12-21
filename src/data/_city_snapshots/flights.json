@@ -6,8 +6,8 @@
   "licence": "data.gov.hk 使用條款；香港機場管理局版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
   "requested_date": "2026-12-20",
-  "fetched_at": "2026-12-20T19:31:53.069Z",
-  "updated_at": "2026-12-20T19:31:24.000Z",
+  "fetched_at": "2026-12-21T00:39:48.414Z",
+  "updated_at": "2026-12-21T00:39:05.000Z",
   "records": [
     {
       "direction": "arrival",
@@ -7092,7 +7092,7 @@
           "airline": "UAL"
         }
       ],
-      "status": "預計 03:53 (21/12/2026)",
+      "status": "到閘口 04:09 (21/12/2026)",
       "statusCode": null
     },
     {
@@ -19432,7 +19432,7 @@
           "airline": "PAL"
         }
       ],
-      "status": "截止登機",
+      "status": "延遲",
       "statusCode": null
     },
     {
@@ -19724,5 +19724,5 @@
       "statusCode": null
     }
   ],
-  "content_hash": "1bba0806599194c221e1f8821356d5a30bd259f4331a443655ed16fd476947eb"
+  "content_hash": "183af42f10752a123e9a939cd14014e92974caff19ea28e8358dbe15552bf4eb"
 }
