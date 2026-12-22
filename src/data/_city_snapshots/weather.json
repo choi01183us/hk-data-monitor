@@ -5,22 +5,22 @@
   "live_url": "https://www.hko.gov.hk/tc/wxinfo/currwx/current.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-22T03:51:03.056Z",
-  "updated_at": "2026-12-22T03:02:00.000Z",
+  "fetched_at": "2026-12-22T10:41:15.271Z",
+  "updated_at": "2026-12-22T10:02:00.000Z",
   "records": [
     {
       "icons": [
-        52
+        76
       ],
-      "report_updated_at": "2026-12-22T03:02:00.000Z",
-      "icon_updated_at": "2026-12-22T02:55:00.000Z",
+      "report_updated_at": "2026-12-22T10:02:00.000Z",
+      "icon_updated_at": "2026-12-22T10:00:00.000Z",
       "temperature": {
         "station": "香港天文台",
-        "value": 17,
+        "value": 18,
         "unit": "C",
-        "recorded_at": "2026-12-22T03:00:00.000Z"
+        "recorded_at": "2026-12-22T10:00:00.000Z"
       }
     }
   ],
-  "content_hash": "2cdac99f528d405e51c2160d6a532e3276f998ab2e5884d730356de0aa69e846"
+  "content_hash": "faffb51e6fe3b4e8a94ea85739771c5d4af27dcde43b277d72a543352de46d97"
 }
