@@ -5,9 +5,19 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-22T10:41:11.393Z",
-  "updated_at": "2026-12-22T10:16:04.000Z",
+  "fetched_at": "2026-12-22T19:35:00.901Z",
+  "updated_at": "2026-12-22T11:21:59.000Z",
   "records": [
+    {
+      "title": "大嶼山南致命交通意外",
+      "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200614.htm",
+      "published_at": "2026-12-22T11:21:59.000Z"
+    },
+    {
+      "title": "食環署深水埗南山邨搜獲過夜活家禽",
+      "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200603.htm",
+      "published_at": "2026-12-22T11:20:00.000Z"
+    },
     {
       "title": "升旗及降旗儀式取消",
       "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200577.htm",
@@ -489,16 +499,6 @@
       "published_at": "2026-12-18T10:05:00.000Z"
     },
     {
-      "title": "​​食環署就涉嫌騙取離崗批准及擅離職守事件下令開展紀律處分程序",
-      "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800596.htm",
-      "published_at": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "title": "​政務司司長主持節慶安排跨部門工作小組會議（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800609.htm",
-      "published_at": "2026-12-18T10:00:00.000Z"
-    },
-    {
       "title": "衞生防護中心調查猴痘確診個案",
       "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800626.htm",
       "published_at": "2026-12-18T10:00:00.000Z"
@@ -509,5 +509,5 @@
       "published_at": "2026-12-18T10:00:00.000Z"
     }
   ],
-  "content_hash": "d04dd73f3c8a9d6183a466a7f552e36fba7ab082093c80272bd0cd96c1dd383b"
+  "content_hash": "11fcb20368ae891fa36fbb3be74565926ea72f7e2a2abb210be0028a2d244f88"
 }
