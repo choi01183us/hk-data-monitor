@@ -5,9 +5,24 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-23T10:45:58.493Z",
-  "updated_at": "2026-12-23T10:31:39.000Z",
+  "fetched_at": "2026-12-23T19:15:14.329Z",
+  "updated_at": "2026-12-23T15:06:29.000Z",
   "records": [
+    {
+      "title": "勞工處高度關注今日在將軍澳發生的致命工作意外",
+      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300790.htm",
+      "published_at": "2026-12-23T15:06:29.000Z"
+    },
+    {
+      "title": "入境處進一步擴展自助申請及領取香港身份證及旅行證件服務",
+      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300620.htm",
+      "published_at": "2026-12-23T11:50:00.000Z"
+    },
+    {
+      "title": "流感活躍度持續攀升　市民應盡快接種疫苗　減低重症和死亡風險",
+      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300578.htm",
+      "published_at": "2026-12-23T11:13:00.000Z"
+    },
     {
       "title": "平安夜及聖誕節特別交通安排",
       "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300594.htm",
@@ -492,22 +507,7 @@
       "title": "香港海關偵破懷疑非法進口活雀鳥（附圖）",
       "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900624.htm",
       "published_at": "2026-12-19T12:23:14.000Z"
-    },
-    {
-      "title": "駐布魯塞爾經貿辦支持巴黎音樂會　促進音樂文化交流（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121800770.htm",
-      "published_at": "2026-12-19T12:01:00.000Z"
-    },
-    {
-      "title": "民政事務總署已開放臨時避寒中心",
-      "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900495.htm",
-      "published_at": "2026-12-19T09:30:00.000Z"
-    },
-    {
-      "title": "​香港海關於機場檢獲約二百二十萬元懷疑可卡因（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900493.htm",
-      "published_at": "2026-12-19T09:15:00.000Z"
     }
   ],
-  "content_hash": "da923b798b49f33c77f835bcb30844f35ff557d792838219d83561c2ee427c88"
+  "content_hash": "deb721f0127badb11b282d2fe3077172500fc5f164c276323849abf444aca379"
 }
