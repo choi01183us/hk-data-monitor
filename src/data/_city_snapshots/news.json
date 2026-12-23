@@ -5,9 +5,14 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-22T19:35:00.901Z",
-  "updated_at": "2026-12-22T11:21:59.000Z",
+  "fetched_at": "2026-12-23T01:39:56.715Z",
+  "updated_at": "2026-12-23T01:15:36.000Z",
   "records": [
+    {
+      "title": "賽馬日跑馬地特別交通措施",
+      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300175.htm",
+      "published_at": "2026-12-23T01:15:36.000Z"
+    },
     {
       "title": "大嶼山南致命交通意外",
       "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200614.htm",
@@ -499,15 +504,10 @@
       "published_at": "2026-12-18T10:05:00.000Z"
     },
     {
-      "title": "衞生防護中心調查猴痘確診個案",
-      "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800626.htm",
-      "published_at": "2026-12-18T10:00:00.000Z"
-    },
-    {
       "title": "東華三院黃大仙醫院甲型流感病毒個案組群",
       "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800629.htm",
       "published_at": "2026-12-18T10:00:00.000Z"
     }
   ],
-  "content_hash": "11fcb20368ae891fa36fbb3be74565926ea72f7e2a2abb210be0028a2d244f88"
+  "content_hash": "644836681fd37c9d1fa7e0bf9bab5c8f234184039393c01d26da2431f0b7ea9a"
 }
