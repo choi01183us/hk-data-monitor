@@ -6,8 +6,8 @@
   "licence": "data.gov.hk 使用條款；香港機場管理局版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
   "requested_date": "2026-12-23",
-  "fetched_at": "2026-12-23T19:15:16.481Z",
-  "updated_at": "2026-12-23T19:14:04.000Z",
+  "fetched_at": "2026-12-24T01:46:24.395Z",
+  "updated_at": "2026-12-24T01:45:58.000Z",
   "records": [
     {
       "direction": "arrival",
@@ -7552,7 +7552,7 @@
           "airline": "MGL"
         }
       ],
-      "status": "到閘口 19:17",
+      "status": "到閘口 19:32",
       "statusCode": null
     },
     {
@@ -19700,5 +19700,5 @@
       "statusCode": null
     }
   ],
-  "content_hash": "119286fd92faf3cb65f72c486f2af895af31779248b80daef43f7e63988349d4"
+  "content_hash": "4d37b817ccdf4a1cc3e719cc0f2adab6901f0610a2d40407d9216c2966a440ea"
 }
