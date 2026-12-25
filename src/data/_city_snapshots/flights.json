@@ -6,8 +6,8 @@
   "licence": "data.gov.hk 使用條款；香港機場管理局版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
   "requested_date": "2026-12-24",
-  "fetched_at": "2026-12-24T19:09:53.810Z",
-  "updated_at": "2026-12-24T19:08:06.000Z",
+  "fetched_at": "2026-12-25T01:41:41.023Z",
+  "updated_at": "2026-12-25T01:38:49.000Z",
   "records": [
     {
       "direction": "arrival",
@@ -11474,7 +11474,7 @@
           "airline": "ETD"
         }
       ],
-      "status": "預計 06:00 (25/12/2026)",
+      "status": "啟航 06:07 (25/12/2026)",
       "statusCode": null
     },
     {
@@ -19610,5 +19610,5 @@
       "statusCode": null
     }
   ],
-  "content_hash": "09c69265be33e970562706e94e8417da7dbbad30d3323c21dae5cc6e2d7c1431"
+  "content_hash": "6bcf30ef32e981004534cda79086655be89316facaa4adcefd422a70bdf58c92"
 }

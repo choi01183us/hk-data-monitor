@@ -5,9 +5,14 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-24T19:09:51.613Z",
-  "updated_at": "2026-12-24T11:45:00.000Z",
+  "fetched_at": "2026-12-25T01:41:39.614Z",
+  "updated_at": "2026-12-25T01:25:00.000Z",
   "records": [
+    {
+      "title": "銀線灣泳灘及清水灣第二灣泳灘懸掛紅旗",
+      "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500210.htm",
+      "published_at": "2026-12-25T01:25:00.000Z"
+    },
     {
       "title": "金管局節日推出新一輪防騙宣傳　多管齊下提醒市民慎防「精準詐騙」",
       "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400558.htm",
@@ -502,12 +507,7 @@
       "title": "​香港金融管理局與印尼中央銀行舉行高級別雙邊會議並宣布落實印尼盾和離岸人民幣雙邊貨幣交易框架（附圖）",
       "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100513.htm",
       "published_at": "2026-12-21T09:45:00.000Z"
-    },
-    {
-      "title": "衞生署公布退伍軍人病個案最新情況",
-      "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100564.htm",
-      "published_at": "2026-12-21T09:30:00.000Z"
     }
   ],
-  "content_hash": "121a0d5b899a88ad66c6744333336aa8f63bf3fb8b575266f7b687a5614bfebd"
+  "content_hash": "91c3c84a339e2c43f47cae7214bf356d3be25cf9c8f62519ee8e154d1e264043"
 }
