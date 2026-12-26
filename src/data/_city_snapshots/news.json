@@ -5,9 +5,24 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-25T10:59:41.547Z",
-  "updated_at": "2026-12-25T09:30:00.000Z",
+  "fetched_at": "2026-12-26T01:35:43.278Z",
+  "updated_at": "2026-12-26T00:16:32.000Z",
   "records": [
+    {
+      "title": "荃灣致命交通意外",
+      "url": "https://www.info.gov.hk/gia/general/202612/26/P2026122600196.htm",
+      "published_at": "2026-12-26T00:16:32.000Z"
+    },
+    {
+      "title": "僱主及僱員在寒冷天氣應採取預防措施",
+      "url": "https://www.info.gov.hk/gia/general/202612/26/P2026122500681.htm",
+      "published_at": "2026-12-25T22:45:48.000Z"
+    },
+    {
+      "title": "紅色火災危險警告",
+      "url": "https://www.info.gov.hk/gia/general/202612/26/P2026122600141.htm",
+      "published_at": "2026-12-25T22:03:22.000Z"
+    },
     {
       "title": "民政事務總署已開放臨時避寒中心",
       "url": "https://www.info.gov.hk/gia/general/202612/25/P2026122500453.htm",
@@ -492,22 +507,7 @@
       "title": "葵涌醫院水痘個案組群",
       "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100638.htm",
       "published_at": "2026-12-21T15:00:00.000Z"
-    },
-    {
-      "title": "​行政長官在北京向國家主席述職後會見傳媒開場發言（只有中文）（附圖／短片）",
-      "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100777.htm",
-      "published_at": "2026-12-21T14:14:00.000Z"
-    },
-    {
-      "title": "升旗及降旗儀式取消",
-      "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100730.htm",
-      "published_at": "2026-12-21T13:05:00.000Z"
-    },
-    {
-      "title": "東華三院黃大仙醫院甲型流感病毒個案組群最新公布",
-      "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100573.htm",
-      "published_at": "2026-12-21T12:00:00.000Z"
     }
   ],
-  "content_hash": "b962f77f044fe40468e86d799feac7ee862be17356eb9b3add6959ebbeef1e14"
+  "content_hash": "5b0689efe61d7af504d136e88bd2b9a2555dc1e18fc52707c00a1b79dd295850"
 }
