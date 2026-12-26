@@ -5,9 +5,24 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-26T01:35:43.278Z",
-  "updated_at": "2026-12-26T00:16:32.000Z",
+  "fetched_at": "2026-12-26T10:31:54.322Z",
+  "updated_at": "2026-12-26T09:30:00.000Z",
   "records": [
+    {
+      "title": "​民政事務總署已開放臨時避寒中心",
+      "url": "https://www.info.gov.hk/gia/general/202612/26/P2026122600440.htm",
+      "published_at": "2026-12-26T09:30:00.000Z"
+    },
+    {
+      "title": "香港海關檢獲懷疑受管制屬瀕危物種的活龜（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/26/P2026122600297.htm",
+      "published_at": "2026-12-26T04:30:29.000Z"
+    },
+    {
+      "title": "銀線灣泳灘及清水灣第二灣泳灘懸掛紅旗",
+      "url": "https://www.info.gov.hk/gia/general/202612/26/P2026122600237.htm",
+      "published_at": "2026-12-26T02:08:00.000Z"
+    },
     {
       "title": "荃灣致命交通意外",
       "url": "https://www.info.gov.hk/gia/general/202612/26/P2026122600196.htm",
@@ -492,22 +507,7 @@
       "title": "僱主及僱員在寒冷天氣應採取預防措施",
       "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122100839.htm",
       "published_at": "2026-12-21T22:45:17.000Z"
-    },
-    {
-      "title": "​有機資源回收中心第一期火警",
-      "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100805.htm",
-      "published_at": "2026-12-21T15:19:43.000Z"
-    },
-    {
-      "title": "​行政長官在北京向國家主席述職後會見傳媒答問內容（附圖／短片）",
-      "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100801.htm",
-      "published_at": "2026-12-21T15:07:00.000Z"
-    },
-    {
-      "title": "葵涌醫院水痘個案組群",
-      "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100638.htm",
-      "published_at": "2026-12-21T15:00:00.000Z"
     }
   ],
-  "content_hash": "5b0689efe61d7af504d136e88bd2b9a2555dc1e18fc52707c00a1b79dd295850"
+  "content_hash": "6ad43e7fc7d94462772d9618a9d645d37ec517f451b1144fb89b024b6ee531f7"
 }
