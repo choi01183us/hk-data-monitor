@@ -6,8 +6,8 @@
   "licence": "data.gov.hk 使用條款；香港機場管理局版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
   "requested_date": "2026-12-26",
-  "fetched_at": "2026-12-26T17:49:05.469Z",
-  "updated_at": "2026-12-26T17:47:33.000Z",
+  "fetched_at": "2026-12-26T22:19:43.916Z",
+  "updated_at": "2026-12-26T22:16:52.000Z",
   "records": [
     {
       "direction": "arrival",
@@ -7063,7 +7063,7 @@
           "airline": "UAL"
         }
       ],
-      "status": "預計 02:42 (27/12/2026)",
+      "status": "到閘口 03:13 (27/12/2026)",
       "statusCode": null
     },
     {
@@ -7135,7 +7135,7 @@
           "airline": "UAL"
         }
       ],
-      "status": "預計 03:09 (27/12/2026)",
+      "status": "到閘口 03:24 (27/12/2026)",
       "statusCode": null
     },
     {
@@ -8769,7 +8769,7 @@
           "airline": "QTR"
         }
       ],
-      "status": "預計 02:57 (27/12/2026)",
+      "status": "到閘口 02:55 (27/12/2026)",
       "statusCode": null
     },
     {
@@ -9762,7 +9762,7 @@
           "airline": "EVA"
         }
       ],
-      "status": "預計 03:00 (27/12/2026)",
+      "status": "到閘口 03:00 (27/12/2026)",
       "statusCode": null
     },
     {
@@ -10190,7 +10190,7 @@
           "airline": "TAP"
         }
       ],
-      "status": "啟航 00:51",
+      "status": "啟航 00:50",
       "statusCode": null
     },
     {
@@ -12300,7 +12300,7 @@
           "airline": "THY"
         }
       ],
-      "status": "啟航 09:26",
+      "status": "啟航 09:25",
       "statusCode": null
     },
     {
@@ -12412,7 +12412,7 @@
           "airline": "CHH"
         }
       ],
-      "status": "啟航 09:31",
+      "status": "啟航 09:30",
       "statusCode": null
     },
     {
@@ -12708,7 +12708,7 @@
           "airline": "CPA"
         }
       ],
-      "status": "啟航 09:47",
+      "status": "啟航 09:45",
       "statusCode": null
     },
     {
@@ -13465,7 +13465,7 @@
           "airline": "CPA"
         }
       ],
-      "status": "啟航 11:07",
+      "status": "啟航 11:05",
       "statusCode": null
     },
     {
@@ -13617,7 +13617,7 @@
           "airline": "CAL"
         }
       ],
-      "status": "啟航 11:26",
+      "status": "啟航 11:25",
       "statusCode": null
     },
     {
@@ -13865,7 +13865,7 @@
           "airline": "CSH"
         }
       ],
-      "status": "啟航 12:12",
+      "status": "啟航 12:10",
       "statusCode": null
     },
     {
@@ -13997,7 +13997,7 @@
           "airline": "CCA"
         }
       ],
-      "status": "啟航 12:21",
+      "status": "啟航 12:20",
       "statusCode": null
     },
     {
@@ -15389,7 +15389,7 @@
           "airline": "QTR"
         }
       ],
-      "status": "啟航 14:47",
+      "status": "啟航 14:45",
       "statusCode": null
     },
     {
@@ -16205,7 +16205,7 @@
           "airline": "QTR"
         }
       ],
-      "status": "啟航 16:17",
+      "status": "啟航 16:15",
       "statusCode": null
     },
     {
@@ -17065,7 +17065,7 @@
           "airline": "HGB"
         }
       ],
-      "status": "啟航 18:02",
+      "status": "啟航 18:00",
       "statusCode": null
     },
     {
@@ -17797,7 +17797,7 @@
           "airline": "CHH"
         }
       ],
-      "status": "啟航 19:37",
+      "status": "啟航 19:35",
       "statusCode": null
     },
     {
@@ -18842,7 +18842,7 @@
           "airline": "UAL"
         }
       ],
-      "status": "預計 04:00 (27/12/2026)",
+      "status": "啟航 04:56 (27/12/2026)",
       "statusCode": null
     },
     {
@@ -19294,7 +19294,7 @@
           "airline": "THY"
         }
       ],
-      "status": "預計 00:40 (27/12/2026)",
+      "status": "啟航 01:01 (27/12/2026)",
       "statusCode": null
     },
     {
@@ -19586,7 +19586,7 @@
           "airline": "BAW"
         }
       ],
-      "status": "預備登機",
+      "status": "啟航 01:05 (27/12/2026)",
       "statusCode": null
     },
     {
@@ -19622,7 +19622,7 @@
           "airline": "CPA"
         }
       ],
-      "status": "截止登機",
+      "status": "啟航 23:54",
       "statusCode": null
     },
     {
@@ -19658,7 +19658,7 @@
           "airline": "HGB"
         }
       ],
-      "status": "截止登機",
+      "status": "啟航 23:52",
       "statusCode": null
     },
     {
@@ -19698,7 +19698,7 @@
           "airline": "ETH"
         }
       ],
-      "status": "截止登機",
+      "status": "啟航 00:28 (27/12/2026)",
       "statusCode": null
     },
     {
@@ -19734,7 +19734,7 @@
           "airline": "MGL"
         }
       ],
-      "status": "截止登機",
+      "status": "啟航 23:54",
       "statusCode": null
     },
     {
@@ -19754,9 +19754,9 @@
           "airline": "CPA"
         }
       ],
-      "status": "截止登機",
+      "status": "啟航 23:54",
       "statusCode": null
     }
   ],
-  "content_hash": "4bae3970ada42cabae5a1cace113618d00b6deabe6d2c318cf144217bd367c45"
+  "content_hash": "03572871560d43decd5e3b42309d3e716af4ccca2bbd4c1509ea389e2ffab24d"
 }
