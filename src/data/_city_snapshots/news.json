@@ -5,9 +5,19 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-27T06:23:27.894Z",
-  "updated_at": "2026-12-27T04:58:00.000Z",
+  "fetched_at": "2026-12-27T13:52:20.083Z",
+  "updated_at": "2026-12-27T09:30:00.000Z",
   "records": [
+    {
+      "title": "民政事務總署已開放臨時避寒中心",
+      "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122700446.htm",
+      "published_at": "2026-12-27T09:30:00.000Z"
+    },
+    {
+      "title": "文化體育及旅遊局局長出席Merry Balloon Parade Hong Kong 2026致辭（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122700411.htm",
+      "published_at": "2026-12-27T08:12:00.000Z"
+    },
     {
       "title": "​還押在囚人士在公立醫院因病不治",
       "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122700317.htm",
@@ -497,17 +507,7 @@
       "title": "日本進口水產的檢測情況",
       "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200432.htm",
       "published_at": "2026-12-22T07:30:00.000Z"
-    },
-    {
-      "title": "外匯基金票據投標結果",
-      "url": "https://www.info.gov.hk/gia/general/202612/22/P2026122200407.htm",
-      "published_at": "2026-12-22T07:10:00.000Z"
-    },
-    {
-      "title": "環保署公布二○二五年廢物統計數字　都市固體廢物人均處置量連續四年下降",
-      "url": "https://www.info.gov.hk/gia/general/202612/22/P2026121700401.htm",
-      "published_at": "2026-12-22T04:30:00.000Z"
     }
   ],
-  "content_hash": "3acfb84c86349872c3c5803680c93b81613e707fe19712993261a4d43d34aceb"
+  "content_hash": "e058dcdc07ad1501e1e40abae60a58b9cbfff22034e1fa5a9bb9d16e63fa1a6e"
 }
