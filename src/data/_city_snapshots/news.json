@@ -5,9 +5,14 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-28T12:17:27.208Z",
-  "updated_at": "2026-12-28T11:30:00.000Z",
+  "fetched_at": "2026-12-28T22:54:15.581Z",
+  "updated_at": "2026-12-28T14:14:00.000Z",
   "records": [
+    {
+      "title": "屋宇署調查飛鵝山芙蓉泌村斜坡倒塌事件",
+      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800682.htm",
+      "published_at": "2026-12-28T14:14:00.000Z"
+    },
     {
       "title": "勞工處調查沙田致命工作意外",
       "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800592.htm",
@@ -477,37 +482,7 @@
       "title": "延長《安全使用移動式升降工作平台指引》中對操作員訓練要求的寬限期",
       "url": "https://www.info.gov.hk/gia/general/202612/24/P2026122300228.htm",
       "published_at": "2026-12-24T02:30:00.000Z"
-    },
-    {
-      "title": "勞工處高度關注今日在將軍澳發生的致命工作意外",
-      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300790.htm",
-      "published_at": "2026-12-23T15:06:29.000Z"
-    },
-    {
-      "title": "入境處進一步擴展自助申請及領取香港身份證及旅行證件服務",
-      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300620.htm",
-      "published_at": "2026-12-23T11:50:00.000Z"
-    },
-    {
-      "title": "流感活躍度持續攀升　市民應盡快接種疫苗　減低重症和死亡風險",
-      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300578.htm",
-      "published_at": "2026-12-23T11:13:00.000Z"
-    },
-    {
-      "title": "平安夜及聖誕節特別交通安排",
-      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300594.htm",
-      "published_at": "2026-12-23T10:31:39.000Z"
-    },
-    {
-      "title": "運輸及物流局局長訪問廣州（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300437.htm",
-      "published_at": "2026-12-23T09:26:00.000Z"
-    },
-    {
-      "title": "與銀行有關的騙案通知",
-      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300532.htm",
-      "published_at": "2026-12-23T09:25:00.000Z"
     }
   ],
-  "content_hash": "b712303f23d47a1ac53a7d03f3a5c2871959a5a77b9519c5cf52dab96981fdb2"
+  "content_hash": "ea41a96c6cda54d0b1300fad275c34175e6f5e7ce095e5df498a006fe163c3e1"
 }
