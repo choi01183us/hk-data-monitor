@@ -6,8 +6,8 @@
   "licence": "data.gov.hk 使用條款；香港機場管理局版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
   "requested_date": "2026-12-29",
-  "fetched_at": "2026-12-29T17:29:28.050Z",
-  "updated_at": "2026-12-29T16:48:05.000Z",
+  "fetched_at": "2026-12-29T23:53:27.794Z",
+  "updated_at": "2026-12-29T23:52:46.000Z",
   "records": [
     {
       "direction": "arrival",
@@ -9246,7 +9246,7 @@
           "airline": "BKP"
         }
       ],
-      "status": "預計 00:12 (30/12/2026)",
+      "status": "到閘口 00:20 (30/12/2026)",
       "statusCode": null
     },
     {
@@ -9414,7 +9414,7 @@
           "airline": "CPA"
         }
       ],
-      "status": "預計 23:50",
+      "status": "到閘口 23:56",
       "statusCode": null
     },
     {
@@ -9466,7 +9466,7 @@
           "airline": "HKE"
         }
       ],
-      "status": "預計 23:52",
+      "status": "到閘口 00:00 (30/12/2026)",
       "statusCode": null
     },
     {
@@ -9634,7 +9634,7 @@
           "airline": "ABL"
         }
       ],
-      "status": "預計 01:47 (30/12/2026)",
+      "status": "到閘口 01:55 (30/12/2026)",
       "statusCode": null
     },
     {
@@ -9666,7 +9666,7 @@
           "airline": "JJP"
         }
       ],
-      "status": "預計 23:42",
+      "status": "到閘口 23:47",
       "statusCode": null
     },
     {
@@ -9706,7 +9706,7 @@
           "airline": "ETD"
         }
       ],
-      "status": "預計 23:45",
+      "status": "到閘口 23:50",
       "statusCode": null
     },
     {
@@ -9738,7 +9738,7 @@
           "airline": "ALK"
         }
       ],
-      "status": "著陸於 23:40",
+      "status": "到閘口 23:44",
       "statusCode": null
     },
     {
@@ -9754,7 +9754,7 @@
           "airline": "HGB"
         }
       ],
-      "status": "預計 00:02 (30/12/2026)",
+      "status": "到閘口 00:09 (30/12/2026)",
       "statusCode": null
     },
     {
@@ -9774,7 +9774,7 @@
           "airline": "JAL"
         }
       ],
-      "status": "預計 00:00 (30/12/2026)",
+      "status": "到閘口 00:08 (30/12/2026)",
       "statusCode": null
     },
     {
@@ -19638,5 +19638,5 @@
       "statusCode": null
     }
   ],
-  "content_hash": "36a8476c13d94a2e962f5b4dd29ff62562912693562f99d3f325b46e49693539"
+  "content_hash": "07d7a120f5a1a41639157015bca670c3a291babe050acb18bca4408476319516"
 }
