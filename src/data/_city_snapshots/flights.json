@@ -6,8 +6,8 @@
   "licence": "data.gov.hk 使用條款；香港機場管理局版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
   "requested_date": "2026-12-28",
-  "fetched_at": "2026-12-28T22:54:16.816Z",
-  "updated_at": "2026-12-28T21:27:26.000Z",
+  "fetched_at": "2026-12-29T07:36:18.674Z",
+  "updated_at": "2026-12-29T07:32:04.000Z",
   "records": [
     {
       "direction": "arrival",
@@ -3438,7 +3438,7 @@
           "airline": "CPA"
         }
       ],
-      "status": "預計 17:08 (29/12/2026)",
+      "status": "預計 16:57 (29/12/2026)",
       "statusCode": null
     },
     {
@@ -19934,5 +19934,5 @@
       "statusCode": null
     }
   ],
-  "content_hash": "8e65231e0f51d6bd80dbc3ed220e4f76a19f59132d281826fe8eeb47235c777e"
+  "content_hash": "e05e00510a59605109be0cdf6331b45a4fcded60fefcdb8f995dc98cd035490a"
 }
