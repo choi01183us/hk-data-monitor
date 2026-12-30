@@ -5,9 +5,74 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-29T17:29:26.826Z",
-  "updated_at": "2026-12-29T16:17:21.000Z",
+  "fetched_at": "2026-12-30T07:05:48.958Z",
+  "updated_at": "2026-12-30T07:00:00.000Z",
   "records": [
+    {
+      "title": "香港青年中樂團周年音樂會呈獻名家中樂佳作",
+      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000249.htm",
+      "published_at": "2026-12-30T07:00:00.000Z"
+    },
+    {
+      "title": "環保署推出《工商機構減廢回收行動約章》　凝聚業界力量邁向「零廢堆填」",
+      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900205.htm",
+      "published_at": "2026-12-30T04:00:00.000Z"
+    },
+    {
+      "title": "自資專上教育提升及啟動補助金計劃接受申請",
+      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000255.htm",
+      "published_at": "2026-12-30T03:15:00.000Z"
+    },
+    {
+      "title": "醫院管理局元旦假期家庭醫學門診服務安排",
+      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000211.htm",
+      "published_at": "2026-12-30T03:05:00.000Z"
+    },
+    {
+      "title": "除夕及元旦特別交通安排",
+      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000274.htm",
+      "published_at": "2026-12-30T03:02:17.000Z"
+    },
+    {
+      "title": "香港／意大利工作假期計劃生效",
+      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900251.htm",
+      "published_at": "2026-12-30T03:00:00.000Z"
+    },
+    {
+      "title": "氫能源跨部門工作小組原則上同意多一項氫燃料技術試驗項目",
+      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900414.htm",
+      "published_at": "2026-12-30T03:00:00.000Z"
+    },
+    {
+      "title": "「人工智能生成網絡風險專責小組」發布公共資源加強網絡防衛韌性",
+      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900572.htm",
+      "published_at": "2026-12-30T03:00:00.000Z"
+    },
+    {
+      "title": "政府公布啟德郵輪碼頭下一份租約招標結果",
+      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000175.htm",
+      "published_at": "2026-12-30T03:00:00.000Z"
+    },
+    {
+      "title": "政府宣布委任專業服務協進支援計劃評審委員會成員",
+      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000251.htm",
+      "published_at": "2026-12-30T03:00:00.000Z"
+    },
+    {
+      "title": "​經修訂的粵港澳大灣區調解員資格資歷評審標準、專業操守最佳準則及跨境爭議調解示範規則正式發布",
+      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900525.htm",
+      "published_at": "2026-12-30T02:30:00.000Z"
+    },
+    {
+      "title": "​《粵港澳大灣區調解員名冊（2026年）》正式發布",
+      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900539.htm",
+      "published_at": "2026-12-30T02:30:00.000Z"
+    },
+    {
+      "title": "特區政府節慶安排跨部門工作小組發放最新資訊：除夕及元旦假期市民和旅客應預早計劃跨境行程",
+      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900540.htm",
+      "published_at": "2026-12-30T02:00:00.000Z"
+    },
     {
       "title": "黃大仙工業意外改列誤殺案",
       "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000014.htm",
@@ -444,5 +509,5 @@
       "published_at": "2026-12-25T01:25:00.000Z"
     }
   ],
-  "content_hash": "871ece3aff84b95f44e8a5960a457d024ebccc1a8ddab2c69d31a798532f7cd8"
+  "content_hash": "364c247fc84dfb5c4fa908db027fa844c2174ac56b932297168a7ae4beddde1d"
 }
