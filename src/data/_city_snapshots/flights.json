@@ -6,8 +6,8 @@
   "licence": "data.gov.hk 使用條款；香港機場管理局版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
   "requested_date": "2026-12-31",
-  "fetched_at": "2026-12-31T17:27:56.614Z",
-  "updated_at": "2026-12-31T17:27:22.000Z",
+  "fetched_at": "2026-12-31T23:50:51.534Z",
+  "updated_at": "2026-12-31T23:43:05.000Z",
   "records": [
     {
       "direction": "arrival",
@@ -8725,7 +8725,7 @@
           "airline": "QTR"
         }
       ],
-      "status": "預計 03:08 (01/01/2027)",
+      "status": "到閘口 03:29 (01/01/2027)",
       "statusCode": null
     },
     {
@@ -9118,7 +9118,7 @@
           "airline": "KAL"
         }
       ],
-      "status": "預計 01:22 (01/01/2027)",
+      "status": "到閘口 01:35 (01/01/2027)",
       "statusCode": null
     },
     {
@@ -9758,7 +9758,7 @@
           "airline": "JAL"
         }
       ],
-      "status": "預計 02:30 (01/01/2027)",
+      "status": "到閘口 02:51 (01/01/2027)",
       "statusCode": null
     },
     {
@@ -19522,5 +19522,5 @@
       "statusCode": null
     }
   ],
-  "content_hash": "7dea6f5ba629a15112dbf6c59be4654cc1bf6ea89fa38ad7ae76d723fd6e11c1"
+  "content_hash": "7b0915e3ea3fe0e48d83236dbbbe2216165562515a0e885f60e22d62a984de60"
 }

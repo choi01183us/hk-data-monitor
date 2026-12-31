@@ -5,9 +5,14 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-31T17:27:53.641Z",
-  "updated_at": "2026-12-31T14:41:27.000Z",
+  "fetched_at": "2026-12-31T23:50:49.410Z",
+  "updated_at": "2026-12-31T22:06:53.000Z",
   "records": [
+    {
+      "title": "紅色火災危險警告",
+      "url": "https://www.info.gov.hk/gia/general/202701/01/P2027010100199.htm",
+      "published_at": "2026-12-31T22:06:53.000Z"
+    },
     {
       "title": "衞生署繼續跟進早前公布的私家醫院網絡安全事件",
       "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100663.htm",
@@ -502,12 +507,7 @@
       "title": "政府公布簡化申請營辦低軌衞星牌照審批安排",
       "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900394.htm",
       "published_at": "2026-12-29T09:00:00.000Z"
-    },
-    {
-      "title": "二零二六年九月工資及薪金總額統計數字",
-      "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900376.htm",
-      "published_at": "2026-12-29T08:30:00.000Z"
     }
   ],
-  "content_hash": "fb1caa4d834d9c29f7aea4b9c8efc9532cd5fb3d2836245032e72abd2982229a"
+  "content_hash": "e480401a0ee592e2ea029b8b6c7cb6688040372fec6d413065845f4741572ed7"
 }
