@@ -5,9 +5,164 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-30T17:15:10.309Z",
-  "updated_at": "2026-12-30T13:20:00.000Z",
+  "fetched_at": "2026-12-31T07:10:02.650Z",
+  "updated_at": "2026-12-31T07:00:00.000Z",
   "records": [
+    {
+      "title": "上水小食食肆被罰暫停營業十四天",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026122100548.htm",
+      "published_at": "2026-12-31T07:00:00.000Z"
+    },
+    {
+      "title": "政府委任方便營商諮詢委員會委員",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100249.htm",
+      "published_at": "2026-12-31T07:00:00.000Z"
+    },
+    {
+      "title": "政府公布「憲法和基本法推廣督導委員會」任命",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100272.htm",
+      "published_at": "2026-12-31T07:00:00.000Z"
+    },
+    {
+      "title": "康文署提醒市民慶祝節日時保持地方清潔",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100298.htm",
+      "published_at": "2026-12-31T07:00:00.000Z"
+    },
+    {
+      "title": "政府委任青年廣場管理諮詢委員會委員",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100302.htm",
+      "published_at": "2026-12-31T07:00:00.000Z"
+    },
+    {
+      "title": "一名男子因非法進口另類吸煙產品被判監三個月",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100429.htm",
+      "published_at": "2026-12-31T07:00:00.000Z"
+    },
+    {
+      "title": "法國和德國部分地區禽肉及禽類產品暫停進口",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100432.htm",
+      "published_at": "2026-12-31T06:35:00.000Z"
+    },
+    {
+      "title": "政府再度委任教育統籌委員會主席及委員",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100233.htm",
+      "published_at": "2026-12-31T06:30:00.000Z"
+    },
+    {
+      "title": "流感活躍程度持續攀升　衞生署提醒學校於假期後復課時採取措施預防流感在校內傳播",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100308.htm",
+      "published_at": "2026-12-31T06:30:00.000Z"
+    },
+    {
+      "title": "寄往巴拿馬（共和國）的郵遞服務恢復正常",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100415.htm",
+      "published_at": "2026-12-31T06:25:00.000Z"
+    },
+    {
+      "title": "「創科產業引導基金」首隻子基金正式成立及啓動（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100287.htm",
+      "published_at": "2026-12-31T04:46:00.000Z"
+    },
+    {
+      "title": "政府委任新一屆非物質文化遺產諮詢委員會",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100182.htm",
+      "published_at": "2026-12-31T04:00:00.000Z"
+    },
+    {
+      "title": "政府公布藝術發展諮詢委員會任命",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100184.htm",
+      "published_at": "2026-12-31T04:00:00.000Z"
+    },
+    {
+      "title": "政府委任香港演藝學院校董會成員",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100186.htm",
+      "published_at": "2026-12-31T04:00:00.000Z"
+    },
+    {
+      "title": "政府委任兒童事務委員會委員",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100202.htm",
+      "published_at": "2026-12-31T04:00:00.000Z"
+    },
+    {
+      "title": "政府委任禁毒常務委員會主席和委員",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100244.htm",
+      "published_at": "2026-12-31T04:00:00.000Z"
+    },
+    {
+      "title": "粉嶺火警特別通知",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100314.htm",
+      "published_at": "2026-12-31T03:40:00.000Z"
+    },
+    {
+      "title": "​大埔海濱公園的香港回歸紀念塔暫停開放",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100228.htm",
+      "published_at": "2026-12-31T03:30:00.000Z"
+    },
+    {
+      "title": "保育歷史建築基金公眾參與項目資助計劃批出四個新項目",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100278.htm",
+      "published_at": "2026-12-31T03:30:00.000Z"
+    },
+    {
+      "title": "政府歡迎保險業監管局程序覆檢委員會發表周年報告",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123000414.htm",
+      "published_at": "2026-12-31T03:15:00.000Z"
+    },
+    {
+      "title": "業主不遵從清拆令及修葺令被判罰款近七萬元",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100284.htm",
+      "published_at": "2026-12-31T03:10:00.000Z"
+    },
+    {
+      "title": "政府出售柴灣用地作電動車高速充電站",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123000297.htm",
+      "published_at": "2026-12-31T03:00:00.000Z"
+    },
+    {
+      "title": "政府委任中小型企業委員會成員",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123000383.htm",
+      "published_at": "2026-12-31T03:00:00.000Z"
+    },
+    {
+      "title": "保險業監管局程序覆檢委員會發表周年報告",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123000412.htm",
+      "published_at": "2026-12-31T03:00:00.000Z"
+    },
+    {
+      "title": "​第五十九期自訂車輛登記號碼計劃接受申請",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100245.htm",
+      "published_at": "2026-12-31T03:00:00.000Z"
+    },
+    {
+      "title": "政府委任香港出口信用保險局諮詢委員會成員",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100252.htm",
+      "published_at": "2026-12-31T03:00:00.000Z"
+    },
+    {
+      "title": "政府委任古物諮詢委員會主席及委員",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100268.htm",
+      "published_at": "2026-12-31T03:00:00.000Z"
+    },
+    {
+      "title": "「2026／2027年度港島、九龍區百萬行」特別交通安排",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100247.htm",
+      "published_at": "2026-12-31T02:13:45.000Z"
+    },
+    {
+      "title": "漁護署推出十條「食・玩・買・學」特色路線及舉辦「漁農十色・山海同遊」設計及創作比賽（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123000409.htm",
+      "published_at": "2026-12-31T02:00:00.000Z"
+    },
+    {
+      "title": "委任獨立監察警方處理投訴委員會新副主席和成員",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123000470.htm",
+      "published_at": "2026-12-31T02:00:00.000Z"
+    },
+    {
+      "title": "重建荔枝窩碼頭合約招標期延長",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100212.htm",
+      "published_at": "2026-12-31T02:00:00.000Z"
+    },
     {
       "title": "教育局局長在雲南參與教師專業交流活動（附圖）",
       "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000262.htm",
@@ -352,162 +507,7 @@
       "title": "「油蔴地警署光影之旅」第二期展覽明年一月七日起接受網上訂購門票預約參觀",
       "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800248.htm",
       "published_at": "2026-12-28T09:45:00.000Z"
-    },
-    {
-      "title": "一名入境旅客管有未完稅香煙罪成判囚（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800477.htm",
-      "published_at": "2026-12-28T09:35:00.000Z"
-    },
-    {
-      "title": "衞生署公布退伍軍人病個案最新情況",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800470.htm",
-      "published_at": "2026-12-28T09:15:00.000Z"
-    },
-    {
-      "title": "政府就專利代理服務規管制度展開公眾諮詢",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800239.htm",
-      "published_at": "2026-12-28T09:00:00.000Z"
-    },
-    {
-      "title": "印度部分地區禽蛋暫停進口",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800419.htm",
-      "published_at": "2026-12-28T08:55:00.000Z"
-    },
-    {
-      "title": "日本進口水產的檢測情況",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800455.htm",
-      "published_at": "2026-12-28T08:40:00.000Z"
-    },
-    {
-      "title": "二零二六年十一月份對外商品貿易統計",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800305.htm",
-      "published_at": "2026-12-28T08:30:00.000Z"
-    },
-    {
-      "title": "入境事務處即日起接受登記使用「智通行」先導計劃服務",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800403.htm",
-      "published_at": "2026-12-28T08:30:00.000Z"
-    },
-    {
-      "title": "港匯指數",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800193.htm",
-      "published_at": "2026-12-28T08:00:00.000Z"
-    },
-    {
-      "title": "勞工處推出綜合電子服務平台「勞工處服務易」",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800230.htm",
-      "published_at": "2026-12-28T08:00:00.000Z"
-    },
-    {
-      "title": "連接西九文化區和大角咀沿海行人通道今日開放（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800306.htm",
-      "published_at": "2026-12-28T07:51:00.000Z"
-    },
-    {
-      "title": "全港美好家庭選舉2027接受報名",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800388.htm",
-      "published_at": "2026-12-28T07:38:00.000Z"
-    },
-    {
-      "title": "環保署公布十一月份檢控數字",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800197.htm",
-      "published_at": "2026-12-28T07:00:00.000Z"
-    },
-    {
-      "title": "香港海關於機場偵破兩宗入境旅客販毒案件（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800379.htm",
-      "published_at": "2026-12-28T06:55:00.000Z"
-    },
-    {
-      "title": "運輸署成立一站式協調辦公室　加快在短期租約停車場應用自動泊車系統",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122700384.htm",
-      "published_at": "2026-12-28T06:00:00.000Z"
-    },
-    {
-      "title": "香港海關偵破懷疑非法進口活雀鳥（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800274.htm",
-      "published_at": "2026-12-28T04:10:00.000Z"
-    },
-    {
-      "title": "人力資源規劃委員會任命",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800182.htm",
-      "published_at": "2026-12-28T04:00:00.000Z"
-    },
-    {
-      "title": "緬甸聯邦共和國總統訪港",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800225.htm",
-      "published_at": "2026-12-28T04:00:00.000Z"
-    },
-    {
-      "title": "香港公園舉行新一期「藝趣坊」（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800252.htm",
-      "published_at": "2026-12-28T04:00:00.000Z"
-    },
-    {
-      "title": "除夕倒數匯演海上交通管制和安全措施",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800221.htm",
-      "published_at": "2026-12-28T03:55:00.000Z"
-    },
-    {
-      "title": "​大型體育活動事務委員會向四項活動頒授「M」品牌認可",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800176.htm",
-      "published_at": "2026-12-28T03:30:00.000Z"
-    },
-    {
-      "title": "特區政府節慶安排跨部門工作小組發放最新資訊：除夕夜特別通關安排下交通及公共運輸服務（附圖）",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122700428.htm",
-      "published_at": "2026-12-28T03:00:00.000Z"
-    },
-    {
-      "title": "康文署流動圖書館一、五及十暫停服務",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800208.htm",
-      "published_at": "2026-12-28T03:00:00.000Z"
-    },
-    {
-      "title": "衞生署邀請機構就「長者牙科外展服務計劃」提交計劃書",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800224.htm",
-      "published_at": "2026-12-28T03:00:00.000Z"
-    },
-    {
-      "title": "政府委任建造業創新及科技基金督導委員會成員",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800235.htm",
-      "published_at": "2026-12-28T03:00:00.000Z"
-    },
-    {
-      "title": "九龍灣運動場重新開放",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800232.htm",
-      "published_at": "2026-12-28T02:50:00.000Z"
-    },
-    {
-      "title": "​銀線灣泳灘及清水灣第二灣泳灘懸掛紅旗",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800173.htm",
-      "published_at": "2026-12-28T01:40:00.000Z"
-    },
-    {
-      "title": "「白表居屋第二市場計劃2025」成功申請者獲發批准信",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122400457.htm",
-      "published_at": "2026-12-28T01:30:00.000Z"
-    },
-    {
-      "title": "更新高才通計劃合資格大學綜合名單",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122400235.htm",
-      "published_at": "2026-12-28T01:00:00.000Z"
-    },
-    {
-      "title": "僱主及僱員在寒冷天氣應採取預防措施",
-      "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122700674.htm",
-      "published_at": "2026-12-27T22:45:28.000Z"
-    },
-    {
-      "title": "民政事務總署已開放臨時避寒中心",
-      "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122700446.htm",
-      "published_at": "2026-12-27T09:30:00.000Z"
-    },
-    {
-      "title": "文化體育及旅遊局局長出席Merry Balloon Parade Hong Kong 2026致辭（只有中文）",
-      "url": "https://www.info.gov.hk/gia/general/202612/27/P2026122700411.htm",
-      "published_at": "2026-12-27T08:12:00.000Z"
     }
   ],
-  "content_hash": "2150dd6052542ec7c33269139d6eb0c5195ed0e8bcf79769f12bbfdae7e02ca4"
+  "content_hash": "a1b09df162c55cb58e0a0bde2b576ce775aa555ae34d4f00a27de18970e36cc8"
 }
