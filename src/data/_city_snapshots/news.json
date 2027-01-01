@@ -5,9 +5,44 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2026-12-31T23:50:49.410Z",
-  "updated_at": "2026-12-31T22:06:53.000Z",
+  "fetched_at": "2027-01-01T07:31:00.642Z",
+  "updated_at": "2027-01-01T07:25:00.000Z",
   "records": [
+    {
+      "title": "​文化體育及旅遊局局長出席「慶賀回歸三十載 2027香港龍獅節暨第九屆世界龍獅日」致辭（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202701/01/P2027010100451.htm",
+      "published_at": "2027-01-01T07:25:00.000Z"
+    },
+    {
+      "title": "文化體育及旅遊局局長出席第60屆工展會「瑞獅躍動・回歸三十載」致辭（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202701/01/P2027010100394.htm",
+      "published_at": "2027-01-01T06:15:00.000Z"
+    },
+    {
+      "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+      "url": "https://www.info.gov.hk/gia/general/202701/01/P2026123100577.htm",
+      "published_at": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "title": "​衞生署持續嚴厲打擊非法管有指明另類吸煙產品（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202701/01/P2026123100625.htm",
+      "published_at": "2027-01-01T03:00:00.000Z"
+    },
+    {
+      "title": "灣仔區致命交通意外",
+      "url": "https://www.info.gov.hk/gia/general/202701/01/P2027010100311.htm",
+      "published_at": "2027-01-01T02:33:19.000Z"
+    },
+    {
+      "title": "銀線灣泳灘懸掛紅旗",
+      "url": "https://www.info.gov.hk/gia/general/202701/01/P2027010100293.htm",
+      "published_at": "2027-01-01T01:56:45.000Z"
+    },
+    {
+      "title": "香港海關擴展自由貿易協定中轉貨物便利計劃",
+      "url": "https://www.info.gov.hk/gia/general/202701/01/P2026123100342.htm",
+      "published_at": "2027-01-01T01:00:00.000Z"
+    },
     {
       "title": "紅色火災危險警告",
       "url": "https://www.info.gov.hk/gia/general/202701/01/P2027010100199.htm",
@@ -472,42 +507,7 @@
       "title": "黃大仙工業意外改列誤殺案",
       "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000014.htm",
       "published_at": "2026-12-29T16:17:21.000Z"
-    },
-    {
-      "title": "公營醫療收費改革推行一年成效顯著",
-      "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900535.htm",
-      "published_at": "2026-12-29T11:00:00.000Z"
-    },
-    {
-      "title": "​運輸及物流局局長出席低空經濟「監管沙盒X」非傳統航空器項目傳媒展示活動致辭（只有中文）",
-      "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900567.htm",
-      "published_at": "2026-12-29T11:00:00.000Z"
-    },
-    {
-      "title": "灣仔百萬行活動一月三日特別交通及運輸安排",
-      "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900517.htm",
-      "published_at": "2026-12-29T10:00:00.000Z"
-    },
-    {
-      "title": "「鄉郊狗隻管理工作小組」召開首次會議　聚焦高風險地點及一站式鄉郊外展服務",
-      "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900421.htm",
-      "published_at": "2026-12-29T09:15:00.000Z"
-    },
-    {
-      "title": "金融管理專員對圓幣錢包科技有限公司違反《支付系統及儲值支付工具條例》採取紀律處分行動",
-      "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900470.htm",
-      "published_at": "2026-12-29T09:10:00.000Z"
-    },
-    {
-      "title": "衞生署正跟進明德醫院網絡安全事件",
-      "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900471.htm",
-      "published_at": "2026-12-29T09:10:00.000Z"
-    },
-    {
-      "title": "政府公布簡化申請營辦低軌衞星牌照審批安排",
-      "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900394.htm",
-      "published_at": "2026-12-29T09:00:00.000Z"
     }
   ],
-  "content_hash": "e480401a0ee592e2ea029b8b6c7cb6688040372fec6d413065845f4741572ed7"
+  "content_hash": "c4a5be10e37a2450932cfbc05d959e9c8d7bc3087eef9d160352b880d864a27d"
 }
