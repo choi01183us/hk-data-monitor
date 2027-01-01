@@ -5,9 +5,14 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2027-01-01T07:31:00.642Z",
-  "updated_at": "2027-01-01T07:25:00.000Z",
+  "fetched_at": "2027-01-01T17:39:54.210Z",
+  "updated_at": "2027-01-01T14:34:00.000Z",
   "records": [
+    {
+      "title": "香港海關於機場偵破三宗入境旅客販毒案件（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202701/01/P2027010100669.htm",
+      "published_at": "2027-01-01T14:34:00.000Z"
+    },
     {
       "title": "​文化體育及旅遊局局長出席「慶賀回歸三十載 2027香港龍獅節暨第九屆世界龍獅日」致辭（只有中文）",
       "url": "https://www.info.gov.hk/gia/general/202701/01/P2027010100451.htm",
@@ -502,12 +507,7 @@
       "title": "特區政府節慶安排跨部門工作小組發放最新資訊：除夕及元旦假期市民和旅客應預早計劃跨境行程",
       "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900540.htm",
       "published_at": "2026-12-30T02:00:00.000Z"
-    },
-    {
-      "title": "黃大仙工業意外改列誤殺案",
-      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000014.htm",
-      "published_at": "2026-12-29T16:17:21.000Z"
     }
   ],
-  "content_hash": "c4a5be10e37a2450932cfbc05d959e9c8d7bc3087eef9d160352b880d864a27d"
+  "content_hash": "9c91101fc4df2b5a2e9e0258ca0d78860c785ed6b21ec47e7a0a409b04da3b2b"
 }
