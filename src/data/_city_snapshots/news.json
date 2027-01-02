@@ -5,9 +5,14 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2027-01-01T17:39:54.210Z",
-  "updated_at": "2027-01-01T14:34:00.000Z",
+  "fetched_at": "2027-01-02T00:01:42.172Z",
+  "updated_at": "2027-01-01T22:00:00.000Z",
   "records": [
+    {
+      "title": "全港賣旗日",
+      "url": "https://www.info.gov.hk/gia/general/202701/02/P2026123100262.htm",
+      "published_at": "2027-01-01T22:00:00.000Z"
+    },
     {
       "title": "香港海關於機場偵破三宗入境旅客販毒案件（附圖）",
       "url": "https://www.info.gov.hk/gia/general/202701/01/P2027010100669.htm",
@@ -502,12 +507,7 @@
       "title": "​《粵港澳大灣區調解員名冊（2026年）》正式發布",
       "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900539.htm",
       "published_at": "2026-12-30T02:30:00.000Z"
-    },
-    {
-      "title": "特區政府節慶安排跨部門工作小組發放最新資訊：除夕及元旦假期市民和旅客應預早計劃跨境行程",
-      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900540.htm",
-      "published_at": "2026-12-30T02:00:00.000Z"
     }
   ],
-  "content_hash": "9c91101fc4df2b5a2e9e0258ca0d78860c785ed6b21ec47e7a0a409b04da3b2b"
+  "content_hash": "12b1d5c1c100165dc9b8060168cdccac5c8023b54ccb6c16b1350172ced0b489"
 }

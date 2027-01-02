@@ -6,8 +6,8 @@
   "licence": "data.gov.hk 使用條款；香港機場管理局版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
   "requested_date": "2027-01-01",
-  "fetched_at": "2027-01-01T17:39:55.382Z",
-  "updated_at": "2027-01-01T17:15:30.000Z",
+  "fetched_at": "2027-01-02T00:01:44.698Z",
+  "updated_at": "2027-01-02T00:00:40.000Z",
   "records": [
     {
       "direction": "arrival",
@@ -7015,7 +7015,7 @@
           "airline": "UAL"
         }
       ],
-      "status": "預計 02:16 (02/01/2027)",
+      "status": "到閘口 02:27 (02/01/2027)",
       "statusCode": null
     },
     {
@@ -7967,7 +7967,7 @@
           "airline": "CHH"
         }
       ],
-      "status": "預計 02:06 (02/01/2027)",
+      "status": "到閘口 02:28 (02/01/2027)",
       "statusCode": null
     },
     {
@@ -8195,7 +8195,7 @@
           "airline": "ETD"
         }
       ],
-      "status": "預計 03:32 (02/01/2027)",
+      "status": "到閘口 03:52 (02/01/2027)",
       "statusCode": null
     },
     {
@@ -9426,7 +9426,7 @@
           "airline": "HKE"
         }
       ],
-      "status": "到閘口 00:11 (02/01/2027)",
+      "status": "到閘口 00:12 (02/01/2027)",
       "statusCode": null
     },
     {
@@ -9706,7 +9706,7 @@
           "airline": "CHH"
         }
       ],
-      "status": "到閘口 23:39",
+      "status": "到閘口 23:40",
       "statusCode": null
     },
     {
@@ -9746,7 +9746,7 @@
           "airline": "ABL"
         }
       ],
-      "status": "預計 01:37 (02/01/2027)",
+      "status": "到閘口 01:40 (02/01/2027)",
       "statusCode": null
     },
     {
@@ -9882,7 +9882,7 @@
           "airline": "HGB"
         }
       ],
-      "status": "預計 01:58 (02/01/2027)",
+      "status": "到閘口 01:59 (02/01/2027)",
       "statusCode": null
     },
     {
@@ -19150,7 +19150,7 @@
           "airline": "HGB"
         }
       ],
-      "status": "預計 00:25 (02/01/2027)",
+      "status": "啟航 00:35 (02/01/2027)",
       "statusCode": null
     },
     {
@@ -19266,7 +19266,7 @@
           "airline": "TGW"
         }
       ],
-      "status": "現正登機",
+      "status": "啟航 00:19 (02/01/2027)",
       "statusCode": null
     },
     {
@@ -19562,7 +19562,7 @@
           "airline": "UAL"
         }
       ],
-      "status": "預計 10:30 (02/01/2027)",
+      "status": "預計 11:30 (02/01/2027)",
       "statusCode": null
     },
     {
@@ -19830,7 +19830,7 @@
           "airline": "HGB"
         }
       ],
-      "status": "預計 00:40 (02/01/2027)",
+      "status": "啟航 01:07 (02/01/2027)",
       "statusCode": null
     },
     {
@@ -19854,7 +19854,7 @@
           "airline": "ANZ"
         }
       ],
-      "status": "截止登機",
+      "status": "啟航 23:57",
       "statusCode": null
     },
     {
@@ -19870,7 +19870,7 @@
           "airline": "ETH"
         }
       ],
-      "status": "截止登機",
+      "status": "啟航 00:10 (02/01/2027)",
       "statusCode": null
     },
     {
@@ -19906,7 +19906,7 @@
           "airline": "MGL"
         }
       ],
-      "status": "截止登機",
+      "status": "啟航 23:54",
       "statusCode": null
     },
     {
@@ -19926,9 +19926,9 @@
           "airline": "CPA"
         }
       ],
-      "status": "截止登機",
+      "status": "啟航 23:52",
       "statusCode": null
     }
   ],
-  "content_hash": "b4f9befbaf1af34570c27ff07dc1e52ebb76512a8d661ef752a339833ae4a651"
+  "content_hash": "c5b9d281b0f66317c30d174590576261bf57ef7cc18d24a4e776369b15a45a91"
 }
