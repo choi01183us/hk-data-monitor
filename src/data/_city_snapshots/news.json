@@ -5,9 +5,29 @@
   "live_url": "https://www.info.gov.hk/gia/general/ctoday.htm",
   "licence": "data.gov.hk 使用條款；香港特區政府版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
-  "fetched_at": "2027-01-02T00:01:42.172Z",
-  "updated_at": "2027-01-01T22:00:00.000Z",
+  "fetched_at": "2027-01-02T06:58:40.161Z",
+  "updated_at": "2027-01-02T06:24:40.000Z",
   "records": [
+    {
+      "title": "青衣致命交通意外",
+      "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200365.htm",
+      "published_at": "2027-01-02T06:24:40.000Z"
+    },
+    {
+      "title": "勞工處調查青衣致命工作意外",
+      "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200338.htm",
+      "published_at": "2027-01-02T05:45:00.000Z"
+    },
+    {
+      "title": "銀線灣泳灘懸掛紅旗",
+      "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200200.htm",
+      "published_at": "2027-01-02T01:45:00.000Z"
+    },
+    {
+      "title": "警方呼籲市民提防偽冒反詐騙協調中心網站（附圖）",
+      "url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200069.htm",
+      "published_at": "2027-01-02T01:00:17.000Z"
+    },
     {
       "title": "全港賣旗日",
       "url": "https://www.info.gov.hk/gia/general/202701/02/P2026123100262.htm",
@@ -474,16 +494,6 @@
       "published_at": "2026-12-30T03:02:17.000Z"
     },
     {
-      "title": "香港／意大利工作假期計劃生效",
-      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900251.htm",
-      "published_at": "2026-12-30T03:00:00.000Z"
-    },
-    {
-      "title": "氫能源跨部門工作小組原則上同意多一項氫燃料技術試驗項目",
-      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900414.htm",
-      "published_at": "2026-12-30T03:00:00.000Z"
-    },
-    {
       "title": "「人工智能生成網絡風險專責小組」發布公共資源加強網絡防衛韌性",
       "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900572.htm",
       "published_at": "2026-12-30T03:00:00.000Z"
@@ -497,17 +507,7 @@
       "title": "政府宣布委任專業服務協進支援計劃評審委員會成員",
       "url": "https://www.info.gov.hk/gia/general/202612/30/P2026123000251.htm",
       "published_at": "2026-12-30T03:00:00.000Z"
-    },
-    {
-      "title": "​經修訂的粵港澳大灣區調解員資格資歷評審標準、專業操守最佳準則及跨境爭議調解示範規則正式發布",
-      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900525.htm",
-      "published_at": "2026-12-30T02:30:00.000Z"
-    },
-    {
-      "title": "​《粵港澳大灣區調解員名冊（2026年）》正式發布",
-      "url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900539.htm",
-      "published_at": "2026-12-30T02:30:00.000Z"
     }
   ],
-  "content_hash": "12b1d5c1c100165dc9b8060168cdccac5c8023b54ccb6c16b1350172ced0b489"
+  "content_hash": "da5a9a3b7a7ea9809af891c2129ded181f5072a7dc77ae6672b22c9f2a741581"
 }

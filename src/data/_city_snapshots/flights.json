@@ -6,8 +6,8 @@
   "licence": "data.gov.hk 使用條款；香港機場管理局版權所有",
   "licence_url": "https://data.gov.hk/tc/terms-and-conditions",
   "requested_date": "2027-01-01",
-  "fetched_at": "2027-01-02T00:01:44.698Z",
-  "updated_at": "2027-01-02T00:00:40.000Z",
+  "fetched_at": "2027-01-02T06:58:43.132Z",
+  "updated_at": "2027-01-02T06:53:05.000Z",
   "records": [
     {
       "direction": "arrival",
@@ -19562,7 +19562,7 @@
           "airline": "UAL"
         }
       ],
-      "status": "預計 11:30 (02/01/2027)",
+      "status": "啟航 12:06 (02/01/2027)",
       "statusCode": null
     },
     {
@@ -19930,5 +19930,5 @@
       "statusCode": null
     }
   ],
-  "content_hash": "c5b9d281b0f66317c30d174590576261bf57ef7cc18d24a4e776369b15a45a91"
+  "content_hash": "118b81ba065c2ec3635a101b226389eb5eb3289b24af64cce002b857f9e193de"
 }
